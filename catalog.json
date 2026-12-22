@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-22T21:35:17+00:00",
+ "generated_at": "2026-12-22T22:15:33+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -95,8 +95,48 @@
    "language": null,
    "topics": [],
    "stargazers_count": 0,
-   "pushed_at": "2026-12-22T20:28:55Z",
+   "pushed_at": "2026-12-22T22:07:44Z",
    "releases": [
+    {
+     "tag_name": "v6.0.0",
+     "name": "Bany AI 6.0.0",
+     "body": "Bany AI 6.0.0\n\nNeu:\n- Bany gibt es jetzt auch für den Mac (Apple-Chip M1 oder neuer, ab macOS 13).\n- Zwei neue Stimmen: Jane und Marius. Sie klingen natürlicher und antworten fast sofort.\n- Stimmen und Spracherkennung laden sich selbst. Du brauchst keine Zusatzdateien mehr.\n- Aufwand wählen: Niedrig, Mittel, Hoch oder Ultra Code. Bany nimmt das passende Modell für deinen Computer.\n- Videos im Chat schneiden: Pausen und einzelne Wörter entfernen, auf Wunsch mit Untertiteln. Dein Original bleibt unverändert.\n- Zahlen, Daten und Uhrzeiten werden richtig vorgelesen.\n- Du kannst freiwillig mitteilen, welche Hardware du hast. Ohne deine Zustimmung wird nichts gesendet.\n\nMac, erstes Öffnen:\n1. Bany-AI-Mac.zip öffnen und „Bany AI“ in den Ordner „Programme“ ziehen.\n2. Bany AI doppelklicken. Der Mac meldet, dass er die App nicht prüfen kann. Klick auf „Fertig“.\n3. Systemeinstellungen öffnen, dann „Datenschutz & Sicherheit“, ganz unten bei Bany AI auf „Dennoch öffnen“.\n4. Fragt der Mac nach dem Schlüsselbund, klick auf „Immer erlauben“. Das kann nach einem Update noch einmal kommen.\nAuf dem Mac gibt es „Programm bedienen“ noch nicht.\n\nDie Stimme Jane stammt aus dem VCTK-Datensatz (CC BY 4.0), das Sprachmodell Pocket TTS von Kyutai (CC BY 4.0).\n",
+     "html_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v6.0.0",
+     "published_at": "2026-12-22T22:07:41Z",
+     "created_at": "2026-12-22T18:22:10Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "Bany-AI-Mac.zip",
+       "size": 216608693,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v6.0.0/Bany-AI-Mac.zip",
+       "digest": "sha256:bfc01dc11ea50a0d970ab92bedfb1667a3f9a4ad30209ad901fce21d3a8f0629",
+       "download_count": 0
+      },
+      {
+       "name": "Bany-AI.exe",
+       "size": 81159861,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v6.0.0/Bany-AI.exe",
+       "digest": "sha256:5d267371af3d7763922df83a94d7677714ac96e14dcb1fbd03a675cddb8f2d95",
+       "download_count": 0
+      },
+      {
+       "name": "bany-update-mac.json",
+       "size": 1752,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v6.0.0/bany-update-mac.json",
+       "digest": "sha256:a0ccec68887a66aa4d859c24d1cd1b034f57398999c4067d800b34d4fe584c29",
+       "download_count": 0
+      },
+      {
+       "name": "bany-update.json",
+       "size": 1747,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v6.0.0/bany-update.json",
+       "digest": "sha256:a4769d16e6c8109a420654d84d9a3ebcb40d666dc78d0062f81e53d2012c1261",
+       "download_count": 0
+      }
+     ]
+    },
     {
      "tag_name": "v5.6.7",
      "name": "Bany AI 5.6.7",
@@ -299,25 +339,6 @@
        "size": 109509659,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v3.0.6/JarvisAgent.exe",
        "digest": "sha256:81bfe9353260a767fd48d6ff0e80b9cf5b0a5a468527f2639f59ec9984993091",
-       "download_count": 1
-      }
-     ]
-    },
-    {
-     "tag_name": "v3.0.4",
-     "name": "v3.0.5",
-     "body": null,
-     "html_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v3.0.4",
-     "published_at": "2026-12-22T19:36:52Z",
-     "created_at": "2026-12-22T18:22:10Z",
-     "prerelease": false,
-     "draft": false,
-     "assets": [
-      {
-       "name": "JarvisAgent.exe",
-       "size": 109508453,
-       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v3.0.4/JarvisAgent.exe",
-       "digest": "sha256:63bc37fc5016503344124a8972d0ae30662d0c05abc4f591f6408ec2c5c2c1ec",
        "download_count": 1
       }
      ]
@@ -1964,23 +1985,30 @@
    "name": "Bany AI",
    "tab": "aether",
    "beschreibung": "Bany AI aus dem Aether-Universum.",
-   "version": "5.6.7",
-   "download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v5.6.7/Bany-AI.exe",
-   "sha256": "7be70f87007beff3fba9847703f9a55c60d9cdb511e77c55069f51ea60bb687b",
-   "groesse_mb": 77.2,
+   "version": "6.0.0",
+   "download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v6.0.0/Bany-AI.exe",
+   "sha256": "5d267371af3d7763922df83a94d7677714ac96e14dcb1fbd03a675cddb8f2d95",
+   "groesse_mb": 77.4,
    "asset_name": "Bany-AI.exe",
-   "mac_assets": {},
-   "changelog": "## Bany AI 5.6.7\n\nNeu in 5.6.7\n- Live-Modus: Rede direkt mit Bany. Klick auf den neuen Knopf neben dem Mikrofon oder drück Strg+L. Bany merkt selbst, wann du fertig bist, und antwortet laut.\n- Apps bauen und Fragen beantworten geht jetzt auch per Stimme.\n- Bilder zeigen im Gespräch mit dem Bild-Knopf, Strg+V oder Hineinziehen. Dafür brauchst du ein Modell, das Bilder versteht.\n- Redezeit pro Tag: Free 30 Minuten, Pro 2 Stunden, Pro+ 4 Stunden, Ultra 6 Stunden, Ultimate unbegrenzt.",
-   "published_at": "2026-12-22T20:28:56Z",
-   "tag": "v5.6.7",
+   "mac_assets": {
+    "universal": {
+     "name": "Bany-AI-Mac.zip",
+     "url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v6.0.0/Bany-AI-Mac.zip",
+     "sha256": "bfc01dc11ea50a0d970ab92bedfb1667a3f9a4ad30209ad901fce21d3a8f0629",
+     "size_mb": 206.6
+    }
+   },
+   "changelog": "## Bany AI 6.0.0\n\nBany AI 6.0.0\n\nNeu:\n- Bany gibt es jetzt auch für den Mac (Apple-Chip M1 oder neuer, ab macOS 13).\n- Zwei neue Stimmen: Jane und Marius. Sie klingen natürlicher und antworten fast sofort.\n- Stimmen und Spracherkennung laden sich selbst. Du brauchst keine Zusatzdateien mehr.\n- Aufwand wählen: Niedrig, Mittel, Hoch oder Ultra Code. Bany nimmt das passende Modell für deinen Computer.\n- Videos im Chat schneiden: Pausen und einzelne Wörter entfernen, auf Wunsch mit Untertiteln. Dein Original bleibt unverändert.\n- Zahlen, Daten und Uhrzeiten werden richtig vorgelesen.\n- Du kannst freiwillig mitteilen, welche Hardware du hast. Ohne deine Zustimmung wird nichts gesendet.\n\nMac, erstes Öffnen:\n1. Bany-AI-Mac.zip öffnen und „Bany AI“ in den Ordner „Programme“ ziehen.\n2. Bany AI doppelklicken. Der Mac meldet, dass er die App nicht prüfen kann. Klick auf „Fertig“.\n3. Systemeinstellungen öffnen, dann „Datenschutz & Sicherheit“, ganz unten bei Bany AI auf „Dennoch öffnen“.\n4. Fragt der Mac nach dem Schlüsselbund, klick auf „Immer erlauben“. Das kann nach einem Update noch einmal kommen.\nAuf dem Mac gibt es „Programm bedienen“ noch nicht.\n\nDie Stimme Jane stammt aus dem VCTK-Datensatz (CC BY 4.0), das Sprachmodell Pocket TTS von Kyutai (CC BY 4.0).",
+   "published_at": "2026-12-22T22:07:41Z",
+   "tag": "v6.0.0",
    "repo": "aethersoftware-NEW/Bany-AI",
    "repo_url": "https://github.com/aethersoftware-NEW/Bany-AI",
-   "release_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v5.6.7",
+   "release_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v6.0.0",
    "homepage": "",
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 3,
+   "downloads": 0,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -2406,7 +2434,7 @@
     "size": 2357,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/latest.json",
     "digest": "sha256:f2b4a8065956f8e6b36b3430a85ee338f3195f611c5a1aec856c4afcda398eaa",
-    "download_count": 8
+    "download_count": 10
    }
   ]
  }
