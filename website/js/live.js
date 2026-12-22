@@ -69,11 +69,11 @@ const day = (v) => new Date(v).toLocaleDateString(de() ? "de-DE" : "en-GB", { da
 const CHECKS = [
   { name: ["Website", "Website"], run: async () => { await get("roadmap.json"); return () => say("Erreichbar", "Reachable"); } },
   { name: ["App-Katalog", "App catalog"], run: async () => {
-    const c = await (await get("https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Store/main/catalog.json")).json();
+    const c = await (await get("https://raw.githubusercontent.com/aethersoftware-NEW/AETHER-Store/main/catalog.json")).json();
     return () => say("Stand: ", "Updated: ") + day(c.generated_at);
   } },
   { name: ["Launcher-Downloads", "Launcher downloads"], run: async () => {
-    const r = await (await get("https://api.github.com/repos/AetherSoftwareInc/AETHER-Store/releases/latest")).json();
+    const r = await (await get("https://api.github.com/repos/aethersoftware-NEW/AETHER-Store/releases/latest")).json();
     return () => say("Aktuell: ", "Latest: ") + r.tag_name + " · " + day(r.published_at);
   } },
   { name: ["Aether-Konto (Anmeldung, Freunde, Party)", "Aether account (sign-in, friends, party)"], run: async () => {

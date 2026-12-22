@@ -16,7 +16,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
-USER = os.environ.get("CATALOG_USER", "AetherSoftwareInc")
+USER = os.environ.get("CATALOG_USER", "aethersoftware-NEW")
 STORE_REPO = f"{USER}/AETHER-Store"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 API = "https://api.github.com"

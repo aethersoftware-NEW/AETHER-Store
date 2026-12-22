@@ -1,7 +1,7 @@
 /* Aether Website – einfaches Menü, Sprache, Pixel-Symbole, Katalog-Daten */
 "use strict";
 (() => {
-const ORG = "AetherSoftwareInc", STORE = `https://github.com/${ORG}/AETHER-Store`;
+const ORG = "aethersoftware-NEW", STORE = `https://github.com/${ORG}/AETHER-Store`;
 const RAW = `https://raw.githubusercontent.com/${ORG}/AETHER-Store/main/`;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const page = document.body.dataset.page || "home";
@@ -203,7 +203,7 @@ const R = {
     appTitle = a.name;
     const btns = [hasWin(a) ? `<a class="btn primary big" href="${esc(a.download_url)}">${t("app.win")}</a>` : "", ...Object.entries(a.mac_assets || {}).map(([k, v]) => `<a class="btn big" href="${esc(v.url)}">${t(k === "arm64" ? "app.macarm" : k === "universal" ? "app.macall" : "app.macintel")}</a>`)].join("");
     const shots = (a.shots || []).filter((s) => s.download_url).map((s) => `<img src="${esc(fixUrl(s.download_url))}" alt="${esc(a.name)}" loading="lazy" data-lb>`).join("");
-    const web = a.id === "aether-lastsignal" ? `<a class="btn primary big" href="https://aethersoftwareinc.github.io/AETHER-LastSignal-Web/">${t("ls.play")}</a>` : "";
+    const web = a.id === "aether-lastsignal" ? `<a class="btn primary big" href="https://aethersoftware-new.github.io/AETHER-LastSignal-Web/">${t("ls.play")}</a>` : "";
     box.innerHTML = `<div class="detail"><div>
       <div class="row" style="align-items:center;margin-bottom:18px">${tileOf(a)}<div><h1 style="font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 6px">${esc(a.name)}</h1>${tagsOf(a)}</div></div>
       <p class="muted" style="font-size:1.1rem">${esc(a.beschreibung)}</p>

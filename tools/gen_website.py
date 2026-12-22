@@ -8,8 +8,8 @@ import os
 import sys
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "website"
-SITE = "https://aethersoftwareinc.github.io/AETHER-Store/"
-DLB = "https://github.com/AetherSoftwareInc/AETHER-Store/releases/latest/download/"
+SITE = "https://aethersoftware-new.github.io/AETHER-Store/"
+DLB = "https://github.com/aethersoftware-NEW/AETHER-Store/releases/latest/download/"
 SRC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "website")
 
 
@@ -115,7 +115,7 @@ HOME_HTML = """
   <div class="ls-row">
     <div><h2>Aether: Last Signal</h2><p data-i18n="ls.p"></p></div>
     <div class="row">
-      <a class="btn primary big" href="https://aethersoftwareinc.github.io/AETHER-LastSignal-Web/" data-i18n="ls.play"></a>
+      <a class="btn primary big" href="https://aethersoftware-new.github.io/AETHER-LastSignal-Web/" data-i18n="ls.play"></a>
       <a class="btn big" href="app.html?id=aether-lastsignal" data-i18n="ls.get"></a>
     </div>
   </div>
@@ -154,13 +154,13 @@ launcher = head("dl.h", "dl.p", '<p class="muted" id="dl-version" style="margin-
   <div class="card"><span class="big-ic">%(i2)s</span><h3 data-i18n="dl.macarm"></h3><p data-i18n="dl.macarm.d"></p><p style="margin-top:20px"><a class="btn primary big" href="%(d)sAether-Launcher-mac-arm64.dmg" data-i18n="dl.mac.b"></a></p></div>
   <div class="card"><span class="big-ic">%(i2)s</span><h3 data-i18n="dl.macintel"></h3><p data-i18n="dl.macintel.d"></p><p style="margin-top:20px"><a class="btn big" href="%(d)sAether-Launcher-mac-intel.dmg" data-i18n="dl.mac.b"></a></p></div>
 </div>
-<p class="fine" style="margin-top:22px"><a href="https://github.com/AetherSoftwareInc/AETHER-Store/releases" target="_blank" rel="noopener" data-i18n="dl.notes"></a> · <a href="https://github.com/AetherSoftwareInc/AETHER-Store/releases" target="_blank" rel="noopener" data-i18n="dl.all"></a></p>
+<p class="fine" style="margin-top:22px"><a href="https://github.com/aethersoftware-NEW/AETHER-Store/releases" target="_blank" rel="noopener" data-i18n="dl.notes"></a> · <a href="https://github.com/aethersoftware-NEW/AETHER-Store/releases" target="_blank" rel="noopener" data-i18n="dl.all"></a></p>
 <div class="trust" style="justify-content:flex-start;margin-top:18px">%(trust)s</div></div></section>
 
 <section id="handy" style="padding-top:20px"><div class="wrap">
   <div class="sec-head"><h2 data-i18n="ph.h"></h2><p data-i18n="ph.p"></p></div>
   <div class="phone-card">
-    <div class="card"><h3 data-i18n="ph.and.h"></h3><p data-i18n="ph.and.p"></p><a class="btn primary" href="https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/controller-app/Aether-Controller.apk" data-i18n="ph.and.b"></a></div>
+    <div class="card"><h3 data-i18n="ph.and.h"></h3><p data-i18n="ph.and.p"></p><a class="btn primary" href="https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/controller-app/Aether-Controller.apk" data-i18n="ph.and.b"></a></div>
     <div class="card"><h3 data-i18n="ph.ios.h"></h3><p data-i18n="ph.ios.p"></p></div>
   </div>
 </div></section>
@@ -205,7 +205,7 @@ images = head("img.h", "img.p", '<p class="fine muted" style="margin-top:10px" d
 <section style="padding-top:34px"><div class="wrap">
   <div class="imggrid" id="imggrid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
   <div class="notice" style="margin-top:44px"><h3 data-i18n="img.team.h" style="margin-bottom:8px"></h3><p data-i18n="img.team.p"></p>
-    <a class="btn sm" href="https://github.com/AetherSoftwareInc/AETHER-Store/tree/main/bilder" target="_blank" rel="noopener" data-i18n="img.open"></a></div>
+    <a class="btn sm" href="https://github.com/aethersoftware-NEW/AETHER-Store/tree/main/bilder" target="_blank" rel="noopener" data-i18n="img.open"></a></div>
 </div></section>
 """
 page("bilder.html", "bilder", "nav.images", images)
