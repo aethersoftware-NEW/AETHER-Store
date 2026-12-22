@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-22T21:01:54+00:00",
+ "generated_at": "2026-12-22T21:35:17+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -112,14 +112,14 @@
        "size": 80959990,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v5.6.7/Bany-AI.exe",
        "digest": "sha256:7be70f87007beff3fba9847703f9a55c60d9cdb511e77c55069f51ea60bb687b",
-       "download_count": 2
+       "download_count": 3
       },
       {
        "name": "bany-update.json",
        "size": 819,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v5.6.7/bany-update.json",
        "digest": "sha256:6009eec6f576f90f13cd4345e7ee052dad161ae64dca950faf411461249e2278",
-       "download_count": 2
+       "download_count": 4
       }
      ]
     },
@@ -1591,14 +1591,14 @@
        "size": 31524150,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Replay/releases/download/v1.0.0/Aether-Replay-mac-arm64.zip",
        "digest": "sha256:94d88efefac889a1d4110463ea8cdcb43ddb616c1c36fbdb050ebe0419d49c55",
-       "download_count": 2
+       "download_count": 3
       },
       {
        "name": "Aether-Replay-mac-intel.zip",
        "size": 33762492,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Replay/releases/download/v1.0.0/Aether-Replay-mac-intel.zip",
        "digest": "sha256:1bd3ceed19f351fcdb9e20e3e253e4829f7751ab1787e6fbb8edf0addb6871dd",
-       "download_count": 2
+       "download_count": 3
       },
       {
        "name": "AETHER-Replay.exe",
@@ -1980,7 +1980,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 2,
+   "downloads": 3,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -2406,7 +2406,7 @@
     "size": 2357,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/latest.json",
     "digest": "sha256:f2b4a8065956f8e6b36b3430a85ee338f3195f611c5a1aec856c4afcda398eaa",
-    "download_count": 6
+    "download_count": 8
    }
   ]
  }
