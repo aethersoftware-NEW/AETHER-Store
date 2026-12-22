@@ -83,9 +83,22 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-22T19:43:29+00:00",
+ "generated_at": "2026-12-22T19:47:50+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
+  {
+   "name": "AETHER-Navigation",
+   "full_name": "aethersoftware-NEW/AETHER-Navigation",
+   "description": null,
+   "html_url": "https://github.com/aethersoftware-NEW/AETHER-Navigation",
+   "homepage": null,
+   "language": null,
+   "topics": [],
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-22T19:45:36Z",
+   "releases": [],
+   "screenshots": []
+  },
   {
    "name": "Aether-Home",
    "full_name": "aethersoftware-NEW/Aether-Home",
@@ -138,14 +151,14 @@
        "size": 80925148,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v5.6.6/Bany-AI.exe",
        "digest": "sha256:be7588cc8f47ba49499eb33ddeed3480ac63d9b83b687f95794327a8c000b920",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "bany-update.json",
        "size": 732,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v5.6.6/bany-update.json",
        "digest": "sha256:7bb9e42225974215e80000e5bb0e600ef1770b23aacd7dbddc32a88761a44347",
-       "download_count": 0
+       "download_count": 2
       }
      ]
     },
@@ -627,14 +640,14 @@
        "size": 670,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Content/releases/download/theme-mitternacht-v1.0.0/manifest.json",
        "digest": "sha256:dcd0ff0237308b1b69908fa5f979c0c211940c3c8165ad51b323e66d4bf2d9f3",
-       "download_count": 0
+       "download_count": 1
       },
       {
        "name": "mitternacht-4k.webp",
        "size": 643728,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Content/releases/download/theme-mitternacht-v1.0.0/mitternacht-4k.webp",
        "digest": "sha256:95ca629835aabd406e67dbc58ad88cb26390204f09923f96abf384b7d06ecdd1",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     },
@@ -653,14 +666,14 @@
        "size": 624,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Content/releases/download/orbital-laeufer-v1.0.0/manifest.json",
        "digest": "sha256:26b5b0cea8046acb551ac33e6dd6a9b37ae7ae2e1794af1166ada755fa717afa",
-       "download_count": 0
+       "download_count": 1
       },
       {
        "name": "orbital.webp",
        "size": 70738,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Content/releases/download/orbital-laeufer-v1.0.0/orbital.webp",
        "digest": "sha256:29dd5a6bf5b25c1a2b31fd442f218c4a76525889414eaaf02b2508cf870a8ba9",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     },
@@ -686,7 +699,7 @@
        "size": 2408,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/manifest.json",
        "digest": "sha256:655dca52b13b206e0a69004869180f27e051d69ebd08943124dd39883e949048",
-       "download_count": 0
+       "download_count": 1
       },
       {
        "name": "qwen2.5-1.5b-instruct-q8_0.gguf.part01",
@@ -700,28 +713,28 @@
        "size": 400000000,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/qwen2.5-1.5b-instruct-q8_0.gguf.part02",
        "digest": "sha256:5d7c96bfe08eb72a082f159d2c7af4d2f522c3a778a34d99fad59298ff93cc02",
-       "download_count": 0
+       "download_count": 1
       },
       {
        "name": "qwen2.5-1.5b-instruct-q8_0.gguf.part03",
        "size": 400000000,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/qwen2.5-1.5b-instruct-q8_0.gguf.part03",
        "digest": "sha256:d83dd2d2ed45ae99135613e4214c31c1db169ba442ee7193d27e8efb3606a495",
-       "download_count": 0
+       "download_count": 1
       },
       {
        "name": "qwen2.5-1.5b-instruct-q8_0.gguf.part04",
        "size": 400000000,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/qwen2.5-1.5b-instruct-q8_0.gguf.part04",
        "digest": "sha256:b839a5e53d3852e62ad3d98f1c90d7299c03f61ddfd388d7951d579abaecba80",
-       "download_count": 0
+       "download_count": 1
       },
       {
        "name": "qwen2.5-1.5b-instruct-q8_0.gguf.part05",
        "size": 294532128,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/qwen2.5-1.5b-instruct-q8_0.gguf.part05",
        "digest": "sha256:754eee9a91f3a27610d5f1dc127249d7630459e1e7d8caf3b80ce072bead973f",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     },
@@ -1575,7 +1588,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 0,
+   "downloads": 2,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -1826,98 +1839,98 @@
   }
  ],
  "store_latest": {
-  "tag_name": "v10.4.0",
-  "name": "Aether Launcher 10.4.0",
-  "body": "## Neu in Aether Launcher 10.4.0\n\n- Freunde sehen unterstützte laufende Spiele, wenn die Aktivitätsfreigabe aktiv ist.\n- Ein grüner Punkt zeigt erkannte Apps. Die Liste unterstützter Apps steht in der Statistik.\n- Der Launcher erfasst seine eigene Zeit, wenn sein Fenster offen ist und keine andere unterstützte App läuft.\n- Zeiten und Rangliste bleiben bis zum Rückblick verborgen. Der Rückblick zeigt auch die Top-Apps.\r\n",
-  "html_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/tag/v10.4.0",
-  "published_at": "2026-12-22T18:21:29Z",
-  "created_at": "2026-12-19T15:33:43Z",
+  "tag_name": "v10.5.0",
+  "name": "Aether Launcher 10.5.0",
+  "body": "﻿## Neu in Aether Launcher 10.5.0\n\n- Neue Abo-Stufen: Pro, Pro+, Ultra und Ultimate mit eigenem Abzeichen und Banner\n- Codes mit frei wählbarer Laufzeit und Verlängerungs-Anfrage\n- Neuer Abo-Tab, aufgeräumter Team-Tab\n- Mac: Absturz bei der Controller-Suche behoben\n- Updates und Downloads kommen jetzt von unserem neuen GitHub-Konto\n",
+  "html_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/tag/v10.5.0",
+  "published_at": "2026-12-22T19:47:31Z",
+  "created_at": "2026-12-22T19:43:29Z",
   "prerelease": false,
   "draft": false,
   "assets": [
    {
     "name": "Aether-Launcher-mac-arm64.app.tar.gz",
-    "size": 14184337,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-mac-arm64.app.tar.gz",
-    "digest": "sha256:a94190a9fd24e77caf96cbfc937c9070f4bf34f72214e40349619cec9f152d22",
-    "download_count": 1
+    "size": 14222047,
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/Aether-Launcher-mac-arm64.app.tar.gz",
+    "digest": "sha256:3b3c60a7a863b72a0447fa488e264bdb185f505a3590364332e9336cf0153c44",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-arm64.app.tar.gz.sig",
     "size": 448,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-mac-arm64.app.tar.gz.sig",
-    "digest": "sha256:71a038088de5394fab27c585e3fb117ca6c38679e790330ebccc69922acf194b",
-    "download_count": 1
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/Aether-Launcher-mac-arm64.app.tar.gz.sig",
+    "digest": "sha256:b86840cb7888421148ad67a8c6c38dde986ccb90fdeb9da0e7bec8ae7dcf3da6",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-arm64.dmg",
-    "size": 14220601,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-mac-arm64.dmg",
-    "digest": "sha256:278ccf6e439dbf35a7bed69ebe58b49f1800ac9b27bd1bb80fd1d31580acd50d",
-    "download_count": 1
+    "size": 14252204,
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/Aether-Launcher-mac-arm64.dmg",
+    "digest": "sha256:c8db6ac7b1de6c06b7bce3b121e6bd3ce8b44eb32548dbce66ff654340b4f2bb",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-arm64.zip",
-    "size": 14184538,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-mac-arm64.zip",
-    "digest": "sha256:3f1fe11276f9e1253587b620ea9852b9da192f3944b1f7df1b2a62e1a0a65654",
-    "download_count": 1
+    "size": 14222656,
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/Aether-Launcher-mac-arm64.zip",
+    "digest": "sha256:400e8b019b3698c7a64c6467de6e2f16b390742e6ee2042ec3a5ba1e47431821",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-intel.app.tar.gz",
-    "size": 14395773,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-mac-intel.app.tar.gz",
-    "digest": "sha256:f4b8da8b6457723aeb3387fcc4122e303c0ce8ccbed355934f94afc1bd7c885f",
-    "download_count": 1
+    "size": 14425574,
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/Aether-Launcher-mac-intel.app.tar.gz",
+    "digest": "sha256:f0b1e41d3eee7241c33fc7c468efed359464084740a65304909972b2c3cb5779",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-intel.app.tar.gz.sig",
     "size": 448,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-mac-intel.app.tar.gz.sig",
-    "digest": "sha256:dc4e748a9a7e02a4c99d86fb4932f33bb832c7b49ed27435fa1a492ba18d8fed",
-    "download_count": 1
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/Aether-Launcher-mac-intel.app.tar.gz.sig",
+    "digest": "sha256:90314723ee2ee88a9b773f6ddefb8cc597464f28135b250ffbb4c7150311cbe1",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-intel.dmg",
-    "size": 14416970,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-mac-intel.dmg",
-    "digest": "sha256:88d2b85f3af4644ffcbb939099083bf661421bb812e39b2e2945b2b48f0950dd",
-    "download_count": 1
+    "size": 14452737,
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/Aether-Launcher-mac-intel.dmg",
+    "digest": "sha256:fd512884a7a62d7d473375f7267b769aefea486ece1f564dad2deb5b4d92a589",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-intel.zip",
-    "size": 14397303,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-mac-intel.zip",
-    "digest": "sha256:1b43bae9c8a02f18157d50feb7864ac40215c6c2273a221572af848f50ddb348",
-    "download_count": 1
+    "size": 14426629,
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/Aether-Launcher-mac-intel.zip",
+    "digest": "sha256:0d785f9ad824ca8a614fe03d2d954381a5722d5cd62628197f1460067ea874fa",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-Setup.exe",
-    "size": 15285947,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-Setup.exe",
-    "digest": "sha256:97e29500769e0503feaef185d6ba3861f7e9dcabfa4d71fa9fedf870e7ab194c",
-    "download_count": 1
+    "size": 15251847,
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/Aether-Launcher-Setup.exe",
+    "digest": "sha256:3c7d71de439ac79c8a6d044506a4098ba486a389b99f5f4906daa146f757a452",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
-    "size": 13162587,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-windows-x64-setup.exe",
-    "digest": "sha256:b47d1d46aba212b0430565da5748528fbdb0c2f8f3a4ce8ad3f5a54ada155a1c",
-    "download_count": 1
+    "size": 13128496,
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/Aether-Launcher-windows-x64-setup.exe",
+    "digest": "sha256:f293372e2f5478bb89bd96d3d9e3fc4d1baca82f959733405082ef014a76e152",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe.sig",
     "size": 452,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-windows-x64-setup.exe.sig",
-    "digest": "sha256:c29956a13a74f45fcf6e307846a3416ea8f8ba19de4cacebb7635b984ed2a264",
-    "download_count": 1
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/Aether-Launcher-windows-x64-setup.exe.sig",
+    "digest": "sha256:dc31f47e0ac46e4a8c9e5abdbf086d8821b74cd88923def4cf75fb313ada7727",
+    "download_count": 0
    },
    {
     "name": "latest.json",
-    "size": 2447,
-    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.4.0/latest.json",
-    "digest": "sha256:6fa9d45b9a68696ba0d4903cd0324c43e4c065b3995a26d40850395ef70a5aca",
-    "download_count": 1
+    "size": 2357,
+    "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/latest.json",
+    "digest": "sha256:f2b4a8065956f8e6b36b3430a85ee338f3195f611c5a1aec856c4afcda398eaa",
+    "download_count": 0
    }
   ]
  }
