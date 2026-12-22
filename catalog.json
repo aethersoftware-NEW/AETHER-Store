@@ -83,9 +83,22 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-22T19:47:50+00:00",
+ "generated_at": "2026-12-22T19:48:13+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
+  {
+   "name": "Aether-Home",
+   "full_name": "aethersoftware-NEW/Aether-Home",
+   "description": null,
+   "html_url": "https://github.com/aethersoftware-NEW/Aether-Home",
+   "homepage": null,
+   "language": null,
+   "topics": [],
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-22T19:48:05Z",
+   "releases": [],
+   "screenshots": []
+  },
   {
    "name": "AETHER-Navigation",
    "full_name": "aethersoftware-NEW/AETHER-Navigation",
@@ -100,10 +113,10 @@
    "screenshots": []
   },
   {
-   "name": "Aether-Home",
-   "full_name": "aethersoftware-NEW/Aether-Home",
+   "name": "Aether-Home-leer",
+   "full_name": "aethersoftware-NEW/Aether-Home-leer",
    "description": null,
-   "html_url": "https://github.com/aethersoftware-NEW/Aether-Home",
+   "html_url": "https://github.com/aethersoftware-NEW/Aether-Home-leer",
    "homepage": null,
    "language": null,
    "topics": [],
@@ -383,14 +396,14 @@
        "size": 28541461,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Focus/releases/download/v1.1.0/Aether-Focus-mac-arm64.zip",
        "digest": "sha256:1ee8a9bac0d07090c8ca3cbfd2eac547e0dc089495aa53b9f97a112a01034a96",
-       "download_count": 0
+       "download_count": 1
       },
       {
        "name": "Aether-Focus-mac-intel.zip",
        "size": 33518926,
        "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Focus/releases/download/v1.1.0/Aether-Focus-mac-intel.zip",
        "digest": "sha256:5d9187719d5f85f120e656f7e1c025b36014bc7ccaf185203ecc0721b5d633d3",
-       "download_count": 0
+       "download_count": 1
       },
       {
        "name": "AETHER-Focus.exe",
