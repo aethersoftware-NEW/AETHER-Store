@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-23T23:05:54+00:00",
+ "generated_at": "2026-12-23T23:41:30+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -95,8 +95,48 @@
    "language": null,
    "topics": [],
    "stargazers_count": 0,
-   "pushed_at": "2026-12-23T21:18:35Z",
+   "pushed_at": "2026-12-23T23:39:53Z",
    "releases": [
+    {
+     "tag_name": "v7.0.5",
+     "name": "Bany AI 7.0.5",
+     "body": "Bany AI 7.0.5\n\n- Neues Coding-Modell: Bei „Ultra Code“ in AETHER Code nimmt Bany jetzt Ornith 9B, wenn dein Computer genug Arbeitsspeicher dafür hat (ab etwa 16 GB, zum Beispiel ein MacBook mit M1). Es ist extra fürs Programmieren trainiert. Klick dafür einmal auf „Ultra Code“, dann lädt Bany es nach deinem Ja (5,6 GB). Bilder versteht es nicht, dafür nimm „Hoch“.\n- Auf dem Mac jetzt auch: die Internetsuche im Hintergrund und die neue Animation beim Aktualisieren.\n\nNeu in 7.0.4:\n- Bany schaut jetzt von selbst im Internet nach, wenn es um Namen, Spiele, Fakten oder Aktuelles geht. Zum Beispiel bei „Baue mir eine Website für …“ oder „Was ist …?“. Das passiert im Hintergrund, im Chat und in AETHER Code. Unter der Antwort stehen die Quellen.\n- Der Browser geht nur noch auf, wenn du darum bittest („Zeig mir das im Browser“) oder Bany eine Seite bedienen soll.\n- Für die Suche gehen nur die Suchwörter raus. Abschalten kannst du das unter Einstellungen › Datenschutz.\n\nNeu in 7.0.3:\n- Updates direkt mit dem lila Knopf in Bany, auch wenn du es über den Aether Launcher installiert hast.\n- Neue Animation beim Aktualisieren.\n\nNeu in 7.0.2:\n- Nutzungslimits neu gestaltet: Ein Klick auf den Ring unten links zeigt dein Geschenk, den Knopf zum Zurücksetzen und bei größerem Limit ein „2×“. Die Balken zeigen jetzt, wie viel du schon verbraucht hast.\n- Weihnachtsgeschenk für Ultimate: der bewegte Hintergrund „Goldene Winternacht“, jetzt auch auf dem Mac.\n\nNeu in Version 7:\n- Weihnachtspost: Klick bis zum 2. Januar auf dein Pet über dem neuen Chat.\n- Videos verstehen: Häng ein Video an und frag, was darin passiert. Ein Klick auf eine Zeit in der Antwort zeigt dir die Stelle. Ohne Grafikkarte dauert das etwas, und kleine lokale Modelle irren sich manchmal.\n- KI-Cut: Schneide direkt im gesprochenen Text, finde Stellen im Video und lass dir Titel, Beschreibung und Kapitel für YouTube schreiben. Unter Windows auch Kurzvideos im Hochformat und Untertitel im Bild.\n- Helfer: Schreib zum Beispiel „Nutze 3 Helfer und …“. Du siehst, wer was macht, und ein Prüfer schaut am Ende drüber.\n- Datenschutz: Nur lokal arbeiten, Warnung vor typischen Passwörtern, Schlüsseln, IBAN und Kartennummern, bevor sie an die Cloud gehen, Chats löschen und alle Daten exportieren.\n- Live-Studio in AETHER Code: Die Webseite wächst neben dem Gespräch mit. Klick an, was anders werden soll.\n- Mehrere Sitzungen: Schreib in anderen Chats weiter, während Bany arbeitet.\n- Pets mit Lumo, Schnee auf dem Eingabefeld und ein eigener Hintergrund für jeden Tarif.\n- Neue Grafikkarte: Bany erkennt sie und schlägt ein passendes Modell vor.\n\nMac, erstes Öffnen:\n1. Bany-AI-Mac-arm64.zip öffnen und „Bany AI“ in den Ordner „Programme“ ziehen.\n2. Bany AI doppelklicken. Der Mac meldet, dass er die App nicht prüfen kann. Klick auf „Fertig“.\n3. Systemeinstellungen öffnen, dann „Datenschutz & Sicherheit“, ganz unten bei Bany AI auf „Dennoch öffnen“.\n4. Fragt der Mac nach dem Schlüsselbund, klick auf „Immer erlauben“. Das kann nach einem Update noch einmal kommen.\n\nDie Stimme Jane stammt aus dem VCTK-Datensatz (CC BY 4.0), das Sprachmodell Pocket TTS von Kyutai (CC BY 4.0).\n",
+     "html_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v7.0.5",
+     "published_at": "2026-12-23T23:39:54Z",
+     "created_at": "2026-12-22T22:19:41Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "Bany-AI-Mac-arm64.zip",
+       "size": 217663044,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.5/Bany-AI-Mac-arm64.zip",
+       "digest": "sha256:007245d169395700a898e2955b96067bfaca1ec5b1d9b19e6c99e6676deb7ba7",
+       "download_count": 0
+      },
+      {
+       "name": "Bany-AI.exe",
+       "size": 81733407,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.5/Bany-AI.exe",
+       "digest": "sha256:0352b264e03b9dc9ae5b419dedb745fc1c0e826ff0f12591c3f82c586de4ec99",
+       "download_count": 0
+      },
+      {
+       "name": "bany-update-mac.json",
+       "size": 3897,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.5/bany-update-mac.json",
+       "digest": "sha256:f027000f9d84fcd3220f3b1a4cf1ccb2453e471afcf90c126e08f1595089f259",
+       "download_count": 0
+      },
+      {
+       "name": "bany-update.json",
+       "size": 3886,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.5/bany-update.json",
+       "digest": "sha256:4c2095701b755f46ef69e6b6680720ddf05a76745906cf47da2a16b506556420",
+       "download_count": 0
+      }
+     ]
+    },
     {
      "tag_name": "v7.0.3",
      "name": "Bany AI 7.0.3",
@@ -112,7 +152,7 @@
        "size": 217639259,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.3/Bany-AI-Mac-arm64.zip",
        "digest": "sha256:35003e7954386dd7fb969f7d1cf5218592c6e8d5ccf952cbaa9cfbdbb2d127ed",
-       "download_count": 1
+       "download_count": 2
       },
       {
        "name": "Bany-AI.exe",
@@ -126,14 +166,14 @@
        "size": 2621,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.3/bany-update-mac.json",
        "digest": "sha256:70806bf716e4e1b4c84d4f4881314d1bcf1f894c9d8e631d8b7ec4f9c9769d57",
-       "download_count": 2
+       "download_count": 4
       },
       {
        "name": "bany-update.json",
        "size": 2906,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.3/bany-update.json",
        "digest": "sha256:dd8b0e9647e61149d67d37f058c50b8edd29cdb268eba4785e60f45f5b481a95",
-       "download_count": 3
+       "download_count": 4
       }
      ]
     },
@@ -411,32 +451,6 @@
        "size": 700,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v5.6.5/bany-update.json",
        "digest": "sha256:62b30187eddb7cbe6f33321c5801bd6b603fbe37ac398be0ccebe1ce1aafd7d4",
-       "download_count": 4
-      }
-     ]
-    },
-    {
-     "tag_name": "v5.6.4",
-     "name": "Bany AI 5.6.4",
-     "body": "Neu in 5.6.4\n- Neue Dynamic Island: klein, wenn nichts läuft, und sie wächst weich auf, sobald Bany arbeitet.\n- Beim App-Bauen siehst du echte Schritte, einen Fortschritts-Ring und die Restzeit.\n- Bany meldet sich mit Haken und „Öffnen“, wenn eine App fertig ist, und mit einem roten Kreuz, wenn etwas nicht klappt.\n- Eigene Anzeigen fürs Denken, Zuhören, Vorlesen und Surfen.\n- „Geht ned“ und „macht nix“ versteht Bany jetzt als Fehlermeldung.\n",
-     "html_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v5.6.4",
-     "published_at": "2026-12-22T18:44:43Z",
-     "created_at": "2026-12-22T18:22:10Z",
-     "prerelease": false,
-     "draft": false,
-     "assets": [
-      {
-       "name": "Bany-AI.exe",
-       "size": 80963606,
-       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v5.6.4/Bany-AI.exe",
-       "digest": "sha256:63b30093fe4989da76bad50f8bf52687a24182d89eee400af581fc4c5c641b4d",
-       "download_count": 3
-      },
-      {
-       "name": "bany-update.json",
-       "size": 838,
-       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v5.6.4/bany-update.json",
-       "digest": "sha256:db990254d7675b8dc7f45c9b1ec3a7dba6305c2d4d9d74b8340c0204781a2fdd",
        "download_count": 4
       }
      ]
@@ -761,7 +775,7 @@
        "size": 15452163,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Aether-Home/releases/download/v1.0.0-beta.1/Aether-Studio-1.0.0-beta.1-Windows.zip",
        "digest": "sha256:e77bedac4582229e61df6545658c58537d11b7cfde7d4a7cfd947466347be8fb",
-       "download_count": 1
+       "download_count": 2
       },
       {
        "name": "Aether-Studio-1.0.1-Windows.zip",
@@ -2086,30 +2100,30 @@
    "name": "Bany AI",
    "tab": "aether",
    "beschreibung": "Bany AI aus dem Aether-Universum.",
-   "version": "7.0.3",
-   "download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.3/Bany-AI.exe",
-   "sha256": "25192554531b0190ea8378a0f7635833b8d90cf5951efd4296171ba2305bf20f",
+   "version": "7.0.5",
+   "download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.5/Bany-AI.exe",
+   "sha256": "0352b264e03b9dc9ae5b419dedb745fc1c0e826ff0f12591c3f82c586de4ec99",
    "groesse_mb": 77.9,
    "asset_name": "Bany-AI.exe",
    "mac_assets": {
     "arm64": {
      "name": "Bany-AI-Mac-arm64.zip",
-     "url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.3/Bany-AI-Mac-arm64.zip",
-     "sha256": "35003e7954386dd7fb969f7d1cf5218592c6e8d5ccf952cbaa9cfbdbb2d127ed",
+     "url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.5/Bany-AI-Mac-arm64.zip",
+     "sha256": "007245d169395700a898e2955b96067bfaca1ec5b1d9b19e6c99e6676deb7ba7",
      "size_mb": 207.6
     }
    },
-   "changelog": "## Bany AI 7.0.3\n\nBany AI 7.0.3\n\n- Updates klappen jetzt direkt mit dem lila Knopf in Bany, auch wenn du Bany über den Aether Launcher installiert hast. Auf 7.0.3 selbst kommst du dort noch einmal über den Launcher.\n- Neue Animation beim Aktualisieren.\n\nFür den Mac bleibt es bei 7.0.2.\n\nNeu in 7.0.2:\n- Nutzungslimits neu gestaltet: Ein Klick auf den Ring unten links zeigt dein Geschenk, den Knopf zum Zurücksetzen und bei größerem Limit ein „2×“. Die Balken zeigen jetzt, wie viel du schon verbraucht hast.\n- Weihnachtsgeschenk für Ultimate: der bewegte Hintergrund „Goldene Winternacht“, jetzt auch auf dem Mac.\n\nNeu in Version 7:\n- Weihnachtspost: Klick bis zum 2. Januar auf dein Pet über dem neuen Chat.\n- Videos verstehen: Häng ein Video an und frag, was darin passiert. Ein Klick auf eine Zeit in der Antwort zeigt dir die Stelle. Ohne Grafikkarte dauert das etwas, und kleine lokale Modelle irren sich manchmal.\n- KI-Cut: Schneide direkt im gesprochenen Text, finde Stellen im Video und lass dir Titel, Beschreibung und Kapitel für YouTube schreiben. Unter Windows auch Kurzvideos im Hochformat und Untertitel im Bild.\n- Helfer: Schreib zum Beispiel „Nutze 3 Helfer und …“. Du siehst, wer was macht, und ein Prüfer schaut am Ende drüber.\n- Datenschutz: Nur lokal arbeiten, Warnung vor typischen Passwörtern, Schlüsseln, IBAN und Kartennummern, bevor sie an die Cloud gehen, Chats löschen und alle Daten exportieren.\n- Live-Studio in AETHER Code: Die Webseite wächst neben dem Gespräch mit. Klick an, was anders werden soll.\n- Mehrere Sitzungen: Schreib in anderen Chats weiter, während Bany arbeitet.\n- Pets mit Lumo, Schnee auf dem Eingabefeld und ein eigener Hintergrund für jeden Tarif.\n- Neue Grafikkarte: Bany erkennt sie und schlägt ein passendes Modell vor.\n\nMac, erstes Öffnen:\n1. Bany-AI-Mac-arm64.zip öffnen und „Bany AI“ in den Ordner „Programme“ ziehen.\n2. Bany AI doppelklicken. Der Mac meldet, dass er die App nicht prüfen kann. Klick auf „Fertig“.\n3. Systemeinstellungen öffnen, dann „Datenschutz & Sicherheit“, ganz unten bei Bany AI auf „Dennoch öffnen“.\n4. Fragt der Mac nach dem Schlüsselbund, klick auf „Immer erlauben“. Das kann nach einem Update noch einmal kommen.\n\nDie Stimme Jane stammt aus dem VCTK-Datensatz (CC BY 4.0), das Sprachmodell Pocket TTS von Kyutai (CC BY 4.0).",
-   "published_at": "2026-12-23T21:18:36Z",
-   "tag": "v7.0.3",
+   "changelog": "## Bany AI 7.0.5\n\nBany AI 7.0.5\n\n- Neues Coding-Modell: Bei „Ultra Code“ in AETHER Code nimmt Bany jetzt Ornith 9B, wenn dein Computer genug Arbeitsspeicher dafür hat (ab etwa 16 GB, zum Beispiel ein MacBook mit M1). Es ist extra fürs Programmieren trainiert. Klick dafür einmal auf „Ultra Code“, dann lädt Bany es nach deinem Ja (5,6 GB). Bilder versteht es nicht, dafür nimm „Hoch“.\n- Auf dem Mac jetzt auch: die Internetsuche im Hintergrund und die neue Animation beim Aktualisieren.\n\nNeu in 7.0.4:\n- Bany schaut jetzt von selbst im Internet nach, wenn es um Namen, Spiele, Fakten oder Aktuelles geht. Zum Beispiel bei „Baue mir eine Website für …“ oder „Was ist …?“. Das passiert im Hintergrund, im Chat und in AETHER Code. Unter der Antwort stehen die Quellen.\n- Der Browser geht nur noch auf, wenn du darum bittest („Zeig mir das im Browser“) oder Bany eine Seite bedienen soll.\n- Für die Suche gehen nur die Suchwörter raus. Abschalten kannst du das unter Einstellungen › Datenschutz.\n\nNeu in 7.0.3:\n- Updates direkt mit dem lila Knopf in Bany, auch wenn du es über den Aether Launcher installiert hast.\n- Neue Animation beim Aktualisieren.\n\nNeu in 7.0.2:\n- Nutzungslimits neu gestaltet: Ein Klick auf den Ring unten links zeigt dein Geschenk, den Knopf zum Zurücksetzen und bei größerem Limit ein „2×“. Die Balken zeigen jetzt, wie viel du schon verbraucht hast.\n- Weihnachtsgeschenk für Ultimate: der bewegte Hintergrund „Goldene Winternacht“, jetzt auch auf dem Mac.\n\nNeu in Version 7:\n- Weihnachtspost: Klick bis zum 2. Januar auf dein Pet über dem neuen Chat.\n- Videos verstehen: Häng ein Video an und frag, was darin passiert. Ein Klick auf eine Zeit in der Antwort zeigt dir die Stelle. Ohne Grafikkarte dauert das etwas, und kleine lokale Modelle irren sich manchmal.\n- KI-Cut: Schneide direkt im gesprochenen Text, finde Stellen im Video und lass dir Titel, Beschreibung und Kapitel für YouTube schreiben. Unter Windows auch Kurzvideos im Hochformat und Untertitel im Bild.\n- Helfer: Schreib zum Beispiel „Nutze 3 Helfer und …“. Du siehst, wer was macht, und ein Prüfer schaut am Ende drüber.\n- Datenschutz: Nur lokal arbeiten, Warnung vor typischen Passwörtern, Schlüsseln, IBAN und Kartennummern, bevor sie an die Cloud gehen, Chats löschen und alle Daten exportieren.\n- Live-Studio in AETHER Code: Die Webseite wächst neben dem Gespräch mit. Klick an, was anders werden soll.\n- Mehrere Sitzungen: Schreib in anderen Chats weiter, während Bany arbeitet.\n- Pets mit Lumo, Schnee auf dem Eingabefeld und ein eigener Hintergrund für jeden Tarif.\n- Neue Grafikkarte: Bany erkennt sie und schlägt ein passendes Modell vor.\n\nMac, erstes Öffnen:\n1. Bany-AI-Mac-arm64.zip öffnen und „Bany AI“ in den Ordner „Programme“ ziehen.\n2. Bany AI doppelklicken. Der Mac meldet, dass er die App nicht prüfen kann. Klick auf „Fertig“.\n3. Systemeinstellungen öffnen, dann „Datenschutz & Sicherheit“, ganz unten bei Bany AI auf „Dennoch öffnen“.\n4. Fragt der Mac nach dem Schlüsselbund, klick auf „Immer erlauben“. Das kann nach einem Update noch einmal kommen.\n\nDie Stimme Jane stammt aus dem VCTK-Datensatz (CC BY 4.0), das Sprachmodell Pocket TTS von Kyutai (CC BY 4.0).",
+   "published_at": "2026-12-23T23:39:54Z",
+   "tag": "v7.0.5",
    "repo": "aethersoftware-NEW/Bany-AI",
    "repo_url": "https://github.com/aethersoftware-NEW/Bany-AI",
-   "release_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v7.0.3",
+   "release_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v7.0.5",
    "homepage": "",
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 3,
+   "downloads": 0,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -2175,7 +2189,7 @@
    "language": "Kotlin",
    "topics": [],
    "stars": 0,
-   "downloads": 1,
+   "downloads": 2,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -2461,84 +2475,84 @@
     "size": 14221762,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/Aether-Launcher-mac-arm64.app.tar.gz",
     "digest": "sha256:e2c20c83a1a64dd6a08cb3cce6db28faf9c104ec6f619d15845b54678f9bb170",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-mac-arm64.app.tar.gz.sig",
     "size": 448,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/Aether-Launcher-mac-arm64.app.tar.gz.sig",
     "digest": "sha256:7d28d95598d770d4ddf5b4d2f3bd62ee7222bb9cd850e0eb8364c6add0337017",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-mac-arm64.dmg",
     "size": 14252375,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/Aether-Launcher-mac-arm64.dmg",
     "digest": "sha256:c8ec5aaafeba01b8caf7a7d8504e6252c5df8c20659a669fc573ea55ccdf8192",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-mac-arm64.zip",
     "size": 14222416,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/Aether-Launcher-mac-arm64.zip",
     "digest": "sha256:ae668432daaca3375d90ea1aac02e07fcb28fd1deec6d61e85bbe39ab1d8cb02",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-mac-intel.app.tar.gz",
     "size": 14425900,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/Aether-Launcher-mac-intel.app.tar.gz",
     "digest": "sha256:1dab64bdb4b908f31996861021016cc1dc55c5aad37882dc642f12c17ad8eb72",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-mac-intel.app.tar.gz.sig",
     "size": 448,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/Aether-Launcher-mac-intel.app.tar.gz.sig",
     "digest": "sha256:44643d6b10b2eae78d514709ecf4bf7ec1fcfd7a0850b5615aa67879fa6a019d",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-mac-intel.dmg",
     "size": 14451508,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/Aether-Launcher-mac-intel.dmg",
     "digest": "sha256:6150c64d356e9f777760976c35cf581f6240941e8c4d58655886eb50075cbf5e",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-mac-intel.zip",
     "size": 14426730,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/Aether-Launcher-mac-intel.zip",
     "digest": "sha256:b4d58a0f247d9311b0f5de0382a9325bf780382272ba8354d7bb065f35c40a21",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-Setup.exe",
     "size": 15246390,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/Aether-Launcher-Setup.exe",
     "digest": "sha256:20bc7a3cbb3ac245a49add93d26ae16dfeee7a8ebfdbf492a5dd68bacc3d810f",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
     "size": 13123030,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/Aether-Launcher-windows-x64-setup.exe",
     "digest": "sha256:7e9926782ad90b4c8a7d601843525e5398e8eb0aac8fe201b020f6e53e438b1c",
-    "download_count": 0
+    "download_count": 2
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe.sig",
     "size": 452,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/Aether-Launcher-windows-x64-setup.exe.sig",
     "digest": "sha256:aae560f9ce979fd2ba25c766eb6811a676ce63eab8ef0ceceb770a56240b9dfc",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "latest.json",
     "size": 2116,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/latest.json",
     "digest": "sha256:7db90641eada6ac290bb122757214416ce072b57af9fc57305ad5c5596f57201",
-    "download_count": 0
+    "download_count": 7
    }
   ]
  }
