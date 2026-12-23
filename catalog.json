@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-23T13:55:23+00:00",
+ "generated_at": "2026-12-23T14:40:06+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -133,7 +133,7 @@
        "size": 1789,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v6.1.0/bany-update.json",
        "digest": "sha256:e9a1c8a4c10de1eb3ea61c5c9aa1530b1850ff84d718023911288d2a743659be",
-       "download_count": 4
+       "download_count": 5
       }
      ]
     },
@@ -2455,7 +2455,7 @@
     "size": 2357,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/latest.json",
     "digest": "sha256:f2b4a8065956f8e6b36b3430a85ee338f3195f611c5a1aec856c4afcda398eaa",
-    "download_count": 37
+    "download_count": 38
    }
   ]
  }
