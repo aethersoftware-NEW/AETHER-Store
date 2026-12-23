@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-23T04:53:26+00:00",
+ "generated_at": "2026-12-23T05:35:52+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -2455,7 +2455,7 @@
     "size": 2357,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.0/latest.json",
     "digest": "sha256:f2b4a8065956f8e6b36b3430a85ee338f3195f611c5a1aec856c4afcda398eaa",
-    "download_count": 26
+    "download_count": 27
    }
   ]
  }
