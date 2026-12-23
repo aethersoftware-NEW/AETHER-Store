@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-23T22:58:30+00:00",
+ "generated_at": "2026-12-23T23:05:54+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -119,7 +119,7 @@
        "size": 81714908,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.3/Bany-AI.exe",
        "digest": "sha256:25192554531b0190ea8378a0f7635833b8d90cf5951efd4296171ba2305bf20f",
-       "download_count": 2
+       "download_count": 3
       },
       {
        "name": "bany-update-mac.json",
@@ -2109,7 +2109,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 2,
+   "downloads": 3,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
