@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-24T00:13:58+00:00",
+ "generated_at": "2026-12-24T01:17:40+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -115,14 +115,14 @@
        "size": 128448539,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Frostfleet-Royale/releases/download/v2.0.1/Frostfleet-Royale-macOS.zip",
        "digest": "sha256:b0c7cc765fb71cf94b4154a129783e12a647327996c92f8c2b79c07155082cec",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "Frostfleet-Royale-windows.zip",
        "size": 106735390,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Frostfleet-Royale/releases/download/v2.0.1/Frostfleet-Royale-windows.zip",
        "digest": "sha256:8e26eecaeea33a0d31d4ead4fc1af45b0aa64f675e240e99ddc6b8d3b77908b9",
-       "download_count": 0
+       "download_count": 3
       }
      ]
     },
@@ -403,14 +403,14 @@
        "size": 3897,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.5/bany-update-mac.json",
        "digest": "sha256:f027000f9d84fcd3220f3b1a4cf1ccb2453e471afcf90c126e08f1595089f259",
-       "download_count": 4
+       "download_count": 5
       },
       {
        "name": "bany-update.json",
        "size": 3886,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.5/bany-update.json",
        "digest": "sha256:4c2095701b755f46ef69e6b6680720ddf05a76745906cf47da2a16b506556420",
-       "download_count": 5
+       "download_count": 7
       }
      ]
     },
@@ -2126,7 +2126,7 @@
     "game"
    ],
    "stars": 0,
-   "downloads": 0,
+   "downloads": 3,
    "icon_emoji": "🎮",
    "shots": [],
    "beta_only": false,
@@ -2552,7 +2552,7 @@
     "size": 2116,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v10.5.2/latest.json",
     "digest": "sha256:7db90641eada6ac290bb122757214416ce072b57af9fc57305ad5c5596f57201",
-    "download_count": 9
+    "download_count": 10
    }
   ]
  }
