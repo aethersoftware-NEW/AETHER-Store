@@ -3,6 +3,30 @@
   "coming_soon": [],
   "news": [
     {
+      "kind": "event",
+      "emoji": "🎄",
+      "pinned": true,
+      "ts": 1798078925714,
+      "title": "Aether Launcher 11: das Weihnachtsupdate",
+      "body": "Neuer Aufbau, neue Farben und alle Aether-Apps auf einer Startseite. Dazu Weihnachtsmusik, Spotify direkt im Launcher und bis zum 26. Dezember ein Geschenk zum Auspacken."
+    },
+    {
+      "kind": "news",
+      "emoji": "🚀",
+      "pinned": false,
+      "ts": 1798078924714,
+      "title": "Frostfleet Royale 2.0 ist da",
+      "body": "Arktisches Battle Royale mit Schiffen, Luftschiffen und Online-Duo, für Windows und Mac. Du findest es unter Entdecken bei den Spielen."
+    },
+    {
+      "kind": "news",
+      "emoji": "🤖",
+      "pinned": false,
+      "ts": 1798078923714,
+      "title": "Bany AI 7 ist da",
+      "body": "Bany sucht jetzt selbst im Internet und hat in AETHER Code ein eigenes Modell zum Programmieren. Für Windows und Mac."
+    },
+    {
       "kind": "news",
       "emoji": "🏠",
       "pinned": false,
@@ -13,74 +37,10 @@
     {
       "kind": "news",
       "emoji": "📡",
-      "pinned": true,
+      "pinned": false,
       "ts": 1796340208336,
       "title": "Aether: Last Signal ist draußen!",
       "body": "Unser erstes Spiel ist jetzt für alle da – kostenlos als Early Access, für Windows und Mac. Koop-Survival-Roadtrip in Pixel-Art: 15 Kapitel, Endlos-Modus, Sofa-Koop zu zweit und Online-Koop (Beta). Du findest es im Launcher unter Spiele."
-    },
-    {
-      "kind": "news",
-      "emoji": "🎮",
-      "pinned": false,
-      "ts": 1796252004702,
-      "title": "Aether Launcher 6.2.0 ist da",
-      "body": "Der Controller-Modus hat jetzt eigene Einstellungen: 20 Startanimationen und 15 Starttöne (je 10 gratis, der Rest mit Pro) mit Vorschau. Spiele entdecken und Downloads verwalten geht direkt mit dem Controller."
-    },
-    {
-      "kind": "news",
-      "emoji": "🌐",
-      "pinned": false,
-      "ts": 1796252003702,
-      "title": "Aether hat jetzt eine Website",
-      "body": "Apps, Downloads für Windows und Mac sowie Logos und Hintergründe zum Mitnehmen: aethersoftware-new.github.io/AETHER-Store"
-    },
-    {
-      "kind": "news",
-      "emoji": "🖼️",
-      "pinned": false,
-      "ts": 1796252002702,
-      "title": "Neue Hintergründe und Logos",
-      "body": "Im Bereich „Bilder“ auf der Website warten neue Wallpaper für PC und Handy."
-    },
-    {
-      "kind": "news",
-      "emoji": "🎬",
-      "pinned": false,
-      "ts": 1795735000000,
-      "title": "Neuer Story-Trailer: Aether: Last Signal",
-      "body": "71 Sekunden aus echten Spielszenen – unter „Spiele“ findest du jetzt Story-Trailer, Feature-Trailer und Teaser."
-    },
-    {
-      "kind": "news",
-      "emoji": "🍎",
-      "pinned": false,
-      "ts": 1795731000000,
-      "title": "Jetzt auch für den Mac",
-      "body": "Der Aether Launcher läuft jetzt auch auf dem Mac – für Apple-Chip (ab macOS 11) und Intel (ab macOS 10.15 Catalina). Download auf GitHub unter AETHER-Store → Releases."
-    },
-    {
-      "kind": "news",
-      "emoji": "📡",
-      "pinned": false,
-      "ts": 1795722000000,
-      "title": "Erster Blick: Aether: Last Signal",
-      "body": "Unser erstes Spiel! Ein Koop-Survival-Roadtrip für 1–2 Spieler. Den Teaser findest du im neuen Bereich „Spiele“. Online-Koop kommt bald."
-    },
-    {
-      "kind": "news",
-      "emoji": "🎉",
-      "pinned": false,
-      "ts": 1795721000000,
-      "title": "Jetzt da: Aether Replay & Aether Rig",
-      "body": "Clips für deine besten Gaming-Momente (Beta) und das Cockpit für deinen PC – beide jetzt im Launcher."
-    },
-    {
-      "kind": "news",
-      "emoji": "✨",
-      "pinned": false,
-      "ts": 1795708560263,
-      "title": "Aus AETHER Store wird Aether Launcher",
-      "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
     }
   ]
 }
