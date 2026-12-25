@@ -43,7 +43,7 @@
    "body": "Unser erstes Spiel ist jetzt für alle da – kostenlos als Early Access, für Windows und Mac. Koop-Survival-Roadtrip in Pixel-Art: 15 Kapitel, Endlos-Modus, Sofa-Koop zu zweit und Online-Koop (Beta). Du findest es im Launcher unter Spiele."
   }
  ],
- "generated_at": "2026-12-25T21:29:06+00:00",
+ "generated_at": "2026-12-25T21:40:33+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -75,14 +75,14 @@
        "size": 129072824,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Frostfleet-Royale/releases/download/v2.1.0/Frostfleet-Royale-macOS.zip",
        "digest": "sha256:0c3fadb63636d66724156a2d089f72d04826d2e68cb6233c8368bd2b4187a4aa",
-       "download_count": 0
+       "download_count": 1
       },
       {
        "name": "Frostfleet-Royale-windows.zip",
        "size": 107359556,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Frostfleet-Royale/releases/download/v2.1.0/Frostfleet-Royale-windows.zip",
        "digest": "sha256:efe680fb0bc07cbb02910453576c3f0233b130ee87f7a58d32fdb81d849e4bb3",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     },
@@ -2128,7 +2128,7 @@
     "game"
    ],
    "stars": 0,
-   "downloads": 0,
+   "downloads": 1,
    "icon_emoji": "🎮",
    "shots": [],
    "beta_only": false,
@@ -2554,7 +2554,7 @@
     "size": 2635,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v11.0.0/latest.json",
     "digest": "sha256:205873409a2d44c98ced3ac5edd720c953f7c71276bec0eaf123f1871341829c",
-    "download_count": 68
+    "download_count": 69
    }
   ]
  }
