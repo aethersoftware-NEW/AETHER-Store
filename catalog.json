@@ -43,7 +43,7 @@
    "body": "Unser erstes Spiel ist jetzt für alle da – kostenlos als Early Access, für Windows und Mac. Koop-Survival-Roadtrip in Pixel-Art: 15 Kapitel, Endlos-Modus, Sofa-Koop zu zweit und Online-Koop (Beta). Du findest es im Launcher unter Spiele."
   }
  ],
- "generated_at": "2026-12-25T01:05:29+00:00",
+ "generated_at": "2026-12-25T02:02:09+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -55,8 +55,48 @@
    "language": null,
    "topics": [],
    "stargazers_count": 0,
-   "pushed_at": "2026-12-24T02:29:10Z",
+   "pushed_at": "2026-12-25T01:36:39Z",
    "releases": [
+    {
+     "tag_name": "v7.1.1",
+     "name": "Bany AI 7.1.1",
+     "body": "Bany AI 7.1.1\r\n\r\n- Mit einer Grafikkarte rechnet Bany jetzt auch deren freien Speicher mit. Helfer arbeiten dadurch öfter gleichzeitig, und Bany merkt sich mehr vom Gespräch, auch wenn im normalen Arbeitsspeicher wenig frei ist.\r\n\r\nNeu in 7.1.0:\r\n- AETHER Code baut Apps jetzt Seite für Seite auf einem festen Grundgerüst. Es hakt deine Wünsche ab und probiert alles aus, bevor es fertig sagt: alle Seiten, alle Knöpfe, den Neustart und ob alles gut lesbar ist.\r\n- Mehrere Aufträge in einer Nachricht: Bany trennt sie und arbeitet sie der Reihe nach ab.\r\n- Helfer können jetzt gleichzeitig arbeiten, auf deinem Computer bis zu drei, wenn der Arbeitsspeicher reicht. Bei großen Apps schlägt Bany selbst vor, wie viele Helfer sinnvoll sind. Leichte Aufgaben wie Nachschlagen macht ein kleines Modell, und Helfer können im Internet suchen.\r\n- Eingebaute Anleitung zum Programmieren mit über 400 Abschnitten. Bany schlägt darin selbst nach, zu Design, Webseiten, Apps, Spielen, Discord-Bots und Fehlern.\r\n- Häng ein Bild an und schreib „So soll es aussehen“. Dafür braucht es ein Modell, das Bilder versteht.\r\n- Bis zu zehn ältere Versionen deiner App, neun neue Vorlagen und neun neue Skills fürs Programmieren.\r\n- Bany merkt sich, welche Fehler schon passiert sind, und erkennt erfundene Links.\r\n- Hinweis über dem Eingabefeld, wenn dein Wochenlimit bald aufgebraucht ist.\r\n- Modelle löschen geht wieder.\r\n\r\nNeu in 7.0.6:\r\n- Bany kann jetzt malen: Schreib im Chat zum Beispiel „Mal mir einen Fuchs im Schnee“. Danach kannst du sagen, was anders sein soll, etwa „mach ihn blau“. Das Bild entsteht auf deinem Computer, unter Windows und auf dem Mac. Bany lädt das kleine Bildmodell einmalig von selbst (2,2 GB), wenn genug Platz frei ist. Ohne Grafikkarte dauert ein Bild etwa eine bis zwei Minuten, auf schwachen Computern länger. Schrift in Bildern gelingt nicht zuverlässig.\r\n- Zweiter Weg für hängende Downloads: Kommt von Ollamas Server kaum etwas an, holt Bany das Coding-Modell Ornith direkt vom Hersteller. Andere Modelle verbinden sich neu und laden an derselben Stelle weiter. Bany sagt dabei, was gerade los ist.\r\n- AETHER Code nimmt bei Mittel, Hoch und Ultra Code jetzt ein echtes Coding-Modell, wenn dein Arbeitsspeicher reicht (ab etwa 16 GB). Fehlt es noch, fragt Bany vor dem Laden, wenn du die Stufe anklickst.\r\n\r\nNeu in 7.0.5:\r\n- Neues Coding-Modell: Bei „Ultra Code“ in AETHER Code nimmt Bany jetzt Ornith 9B, wenn dein Computer genug Arbeitsspeicher dafür hat (ab etwa 16 GB, zum Beispiel ein MacBook mit M1). Es ist extra fürs Programmieren trainiert. Klick dafür einmal auf „Ultra Code“, dann lädt Bany es nach deinem Ja (5,6 GB). Bilder versteht es nicht, dafür nimm „Hoch“.\r\n- Auf dem Mac jetzt auch: die Internetsuche im Hintergrund und die neue Animation beim Aktualisieren.\r\n\r\nNeu in 7.0.4:\r\n- Bany schaut jetzt von selbst im Internet nach, wenn es um Namen, Spiele, Fakten oder Aktuelles geht. Zum Beispiel bei „Baue mir eine Website für …“ oder „Was ist …?“. Das passiert im Hintergrund, im Chat und in AETHER Code. Unter der Antwort stehen die Quellen.\r\n- Der Browser geht nur noch auf, wenn du darum bittest („Zeig mir das im Browser“) oder Bany eine Seite bedienen soll.\r\n- Für die Suche gehen nur die Suchwörter raus. Abschalten kannst du das unter Einstellungen › Datenschutz.\r\n\r\nNeu in 7.0.3:\r\n- Updates direkt mit dem lila Knopf in Bany, auch wenn du es über den Aether Launcher installiert hast.\r\n- Neue Animation beim Aktualisieren.\r\n\r\nNeu in 7.0.2:\r\n- Nutzungslimits neu gestaltet: Ein Klick auf den Ring unten links zeigt dein Geschenk, den Knopf zum Zurücksetzen und bei größerem Limit ein „2×“. Die Balken zeigen jetzt, wie viel du schon verbraucht hast.\r\n- Weihnachtsgeschenk für Ultimate: der bewegte Hintergrund „Goldene Winternacht“, jetzt auch auf dem Mac.\r\n\r\nNeu in Version 7:\r\n- Weihnachtspost: Klick bis zum 2. Januar auf dein Pet über dem neuen Chat.\r\n- Videos verstehen: Häng ein Video an und frag, was darin passiert. Ein Klick auf eine Zeit in der Antwort zeigt dir die Stelle. Ohne Grafikkarte dauert das etwas, und kleine lokale Modelle irren sich manchmal.\r\n- KI-Cut: Schneide direkt im gesprochenen Text, finde Stellen im Video und lass dir Titel, Beschreibung und Kapitel für YouTube schreiben. Unter Windows auch Kurzvideos im Hochformat und Untertitel im Bild.\r\n- Helfer: Schreib zum Beispiel „Nutze 3 Helfer und …“. Du siehst, wer was macht, und ein Prüfer schaut am Ende drüber.\r\n- Datenschutz: Nur lokal arbeiten, Warnung vor typischen Passwörtern, Schlüsseln, IBAN und Kartennummern, bevor sie an die Cloud gehen, Chats löschen und alle Daten exportieren.\r\n- Live-Studio in AETHER Code: Die Webseite wächst neben dem Gespräch mit. Klick an, was anders werden soll.\r\n- Mehrere Sitzungen: Schreib in anderen Chats weiter, während Bany arbeitet.\r\n- Pets mit Lumo, Schnee auf dem Eingabefeld und ein eigener Hintergrund für jeden Tarif.\r\n- Neue Grafikkarte: Bany erkennt sie und schlägt ein passendes Modell vor.\r\n\r\nMac, erstes Öffnen:\r\n1. Bany-AI-Mac-arm64.zip öffnen und „Bany AI“ in den Ordner „Programme“ ziehen.\r\n2. Bany AI doppelklicken. Der Mac meldet, dass er die App nicht prüfen kann. Klick auf „Fertig“.\r\n3. Systemeinstellungen öffnen, dann „Datenschutz & Sicherheit“, ganz unten bei Bany AI auf „Dennoch öffnen“.\r\n4. Fragt der Mac nach dem Schlüsselbund, klick auf „Immer erlauben“. Das kann nach einem Update noch einmal kommen.\r\n\r\nDie Stimme Jane stammt aus dem VCTK-Datensatz (CC BY 4.0), das Sprachmodell Pocket TTS von Kyutai (CC BY 4.0).\r\n\n\nMac: Die Datei Bany-AI-Mac-arm64.zip ist weiter Version 7.1.0. Die Änderung in 7.1.1 betrifft nur Windows-PCs mit Grafikkarte.\n",
+     "html_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v7.1.1",
+     "published_at": "2026-12-25T01:36:39Z",
+     "created_at": "2026-12-22T22:19:41Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "Bany-AI-Mac-arm64.zip",
+       "size": 237775950,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.1/Bany-AI-Mac-arm64.zip",
+       "digest": "sha256:3a7cb28622f0679f3961431cf51270156dce532fc30c3b240e016ceab27c87c1",
+       "download_count": 1
+      },
+      {
+       "name": "Bany-AI.exe",
+       "size": 82300230,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.1/Bany-AI.exe",
+       "digest": "sha256:9a25974679736ef83d9db22fa2cbdb96e8d774353378c520be3d468f97fc26b6",
+       "download_count": 2
+      },
+      {
+       "name": "bany-update-mac.json",
+       "size": 6149,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.1/bany-update-mac.json",
+       "digest": "sha256:93e43772761f2a420c75073f9f5c91c84f1833f072687b035aca3521383e4dc8",
+       "download_count": 2
+      },
+      {
+       "name": "bany-update.json",
+       "size": 6381,
+       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.1/bany-update.json",
+       "digest": "sha256:73c4176b92f8aabd93e65d85638e3ec7c26f89569f254b04737fa26781142465",
+       "download_count": 3
+      }
+     ]
+    },
     {
      "tag_name": "v7.1.0",
      "name": "Bany AI 7.1.0",
@@ -93,7 +133,7 @@
        "size": 6138,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.0/bany-update.json",
        "digest": "sha256:b1355412a4c506c10f6e28f4253ad3a41bffa12c93723c56ded2105d2ce71933",
-       "download_count": 11
+       "download_count": 12
       }
      ]
     },
@@ -399,32 +439,6 @@
        "size": 819,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v5.6.7/bany-update.json",
        "digest": "sha256:6009eec6f576f90f13cd4345e7ee052dad161ae64dca950faf411461249e2278",
-       "download_count": 4
-      }
-     ]
-    },
-    {
-     "tag_name": "v5.6.6",
-     "name": "Bany AI 5.6.6",
-     "body": "Neu in 5.6.6\n- Weitermachen in AETHER Code: Schließt du Bany mitten im Bauen, geht es danach genau dort weiter. Beantwortete Fragen kommen nicht noch einmal, und das halbe Programm bleibt erhalten.\n- Das spart Tokens: Bany schreibt nur noch den Rest.\n- Das AETHER-Dreieck ist jetzt auch das Symbol der Datei. Hast du Bany an die Taskleiste angeheftet, löse es einmal und hefte es neu an.\n",
-     "html_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v5.6.6",
-     "published_at": "2026-12-22T19:33:46Z",
-     "created_at": "2026-12-22T18:22:10Z",
-     "prerelease": false,
-     "draft": false,
-     "assets": [
-      {
-       "name": "Bany-AI.exe",
-       "size": 80925148,
-       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v5.6.6/Bany-AI.exe",
-       "digest": "sha256:be7588cc8f47ba49499eb33ddeed3480ac63d9b83b687f95794327a8c000b920",
-       "download_count": 4
-      },
-      {
-       "name": "bany-update.json",
-       "size": 732,
-       "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v5.6.6/bany-update.json",
-       "digest": "sha256:7bb9e42225974215e80000e5bb0e600ef1770b23aacd7dbddc32a88761a44347",
        "download_count": 4
       }
      ]
@@ -2074,30 +2088,30 @@
    "name": "Bany AI",
    "tab": "aether",
    "beschreibung": "Bany AI aus dem Aether-Universum.",
-   "version": "7.1.0",
-   "download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.0/Bany-AI.exe",
-   "sha256": "8394efc708f9dbed8a8ddb65f7854d9e9430a8755c0aa42eaacccd926ace3231",
+   "version": "7.1.1",
+   "download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.1/Bany-AI.exe",
+   "sha256": "9a25974679736ef83d9db22fa2cbdb96e8d774353378c520be3d468f97fc26b6",
    "groesse_mb": 78.5,
    "asset_name": "Bany-AI.exe",
    "mac_assets": {
     "arm64": {
      "name": "Bany-AI-Mac-arm64.zip",
-     "url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.0/Bany-AI-Mac-arm64.zip",
+     "url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.1/Bany-AI-Mac-arm64.zip",
      "sha256": "3a7cb28622f0679f3961431cf51270156dce532fc30c3b240e016ceab27c87c1",
      "size_mb": 226.8
     }
    },
-   "changelog": "## Bany AI 7.1.0\n\nBany AI 7.1.0\r\n\r\n- AETHER Code baut Apps jetzt Seite für Seite auf einem festen Grundgerüst. Es hakt deine Wünsche ab und probiert alles aus, bevor es fertig sagt: alle Seiten, alle Knöpfe, den Neustart und ob alles gut lesbar ist.\r\n- Mehrere Aufträge in einer Nachricht: Bany trennt sie und arbeitet sie der Reihe nach ab.\r\n- Helfer können jetzt gleichzeitig arbeiten, auf deinem Computer bis zu drei, wenn der Arbeitsspeicher reicht. Bei großen Apps schlägt Bany selbst vor, wie viele Helfer sinnvoll sind. Leichte Aufgaben wie Nachschlagen macht ein kleines Modell, und Helfer können im Internet suchen.\r\n- Eingebaute Anleitung zum Programmieren mit über 400 Abschnitten. Bany schlägt darin selbst nach, zu Design, Webseiten, Apps, Spielen, Discord-Bots und Fehlern.\r\n- Häng ein Bild an und schreib „So soll es aussehen“. Dafür braucht es ein Modell, das Bilder versteht.\r\n- Bis zu zehn ältere Versionen deiner App, neun neue Vorlagen und neun neue Skills fürs Programmieren.\r\n- Bany merkt sich, welche Fehler schon passiert sind, und erkennt erfundene Links.\r\n- Hinweis über dem Eingabefeld, wenn dein Wochenlimit bald aufgebraucht ist.\r\n- Modelle löschen geht wieder.\r\n\r\nNeu in 7.0.6:\r\n- Bany kann jetzt malen: Schreib im Chat zum Beispiel „Mal mir einen Fuchs im Schnee“. Danach kannst du sagen, was anders sein soll, etwa „mach ihn blau“. Das Bild entsteht auf deinem Computer, unter Windows und auf dem Mac. Bany lädt das kleine Bildmodell einmalig von selbst (2,2 GB), wenn genug Platz frei ist. Ohne Grafikkarte dauert ein Bild etwa eine bis zwei Minuten, auf schwachen Computern länger. Schrift in Bildern gelingt nicht zuverlässig.\r\n- Zweiter Weg für hängende Downloads: Kommt von Ollamas Server kaum etwas an, holt Bany das Coding-Modell Ornith direkt vom Hersteller. Andere Modelle verbinden sich neu und laden an derselben Stelle weiter. Bany sagt dabei, was gerade los ist.\r\n- AETHER Code nimmt bei Mittel, Hoch und Ultra Code jetzt ein echtes Coding-Modell, wenn dein Arbeitsspeicher reicht (ab etwa 16 GB). Fehlt es noch, fragt Bany vor dem Laden, wenn du die Stufe anklickst.\r\n\r\nNeu in 7.0.5:\r\n- Neues Coding-Modell: Bei „Ultra Code“ in AETHER Code nimmt Bany jetzt Ornith 9B, wenn dein Computer genug Arbeitsspeicher dafür hat (ab etwa 16 GB, zum Beispiel ein MacBook mit M1). Es ist extra fürs Programmieren trainiert. Klick dafür einmal auf „Ultra Code“, dann lädt Bany es nach deinem Ja (5,6 GB). Bilder versteht es nicht, dafür nimm „Hoch“.\r\n- Auf dem Mac jetzt auch: die Internetsuche im Hintergrund und die neue Animation beim Aktualisieren.\r\n\r\nNeu in 7.0.4:\r\n- Bany schaut jetzt von selbst im Internet nach, wenn es um Namen, Spiele, Fakten oder Aktuelles geht. Zum Beispiel bei „Baue mir eine Website für …“ oder „Was ist …?“. Das passiert im Hintergrund, im Chat und in AETHER Code. Unter der Antwort stehen die Quellen.\r\n- Der Browser geht nur noch auf, wenn du darum bittest („Zeig mir das im Browser“) oder Bany eine Seite bedienen soll.\r\n- Für die Suche gehen nur die Suchwörter raus. Abschalten kannst du das unter Einstellungen › Datenschutz.\r\n\r\nNeu in 7.0.3:\r\n- Updates direkt mit dem lila Knopf in Bany, auch wenn du es über den Aether Launcher installiert hast.\r\n- Neue Animation beim Aktualisieren.\r\n\r\nNeu in 7.0.2:\r\n- Nutzungslimits neu gestaltet: Ein Klick auf den Ring unten links zeigt dein Geschenk, den Knopf zum Zurücksetzen und bei größerem Limit ein „2×“. Die Balken zeigen jetzt, wie viel du schon verbraucht hast.\r\n- Weihnachtsgeschenk für Ultimate: der bewegte Hintergrund „Goldene Winternacht“, jetzt auch auf dem Mac.\r\n\r\nNeu in Version 7:\r\n- Weihnachtspost: Klick bis zum 2. Januar auf dein Pet über dem neuen Chat.\r\n- Videos verstehen: Häng ein Video an und frag, was darin passiert. Ein Klick auf eine Zeit in der Antwort zeigt dir die Stelle. Ohne Grafikkarte dauert das etwas, und kleine lokale Modelle irren sich manchmal.\r\n- KI-Cut: Schneide direkt im gesprochenen Text, finde Stellen im Video und lass dir Titel, Beschreibung und Kapitel für YouTube schreiben. Unter Windows auch Kurzvideos im Hochformat und Untertitel im Bild.\r\n- Helfer: Schreib zum Beispiel „Nutze 3 Helfer und …“. Du siehst, wer was macht, und ein Prüfer schaut am Ende drüber.\r\n- Datenschutz: Nur lokal arbeiten, Warnung vor typischen Passwörtern, Schlüsseln, IBAN und Kartennummern, bevor sie an die Cloud gehen, Chats löschen und alle Daten exportieren.\r\n- Live-Studio in AETHER Code: Die Webseite wächst neben dem Gespräch mit. Klick an, was anders werden soll.\r\n- Mehrere Sitzungen: Schreib in anderen Chats weiter, während Bany arbeitet.\r\n- Pets mit Lumo, Schnee auf dem Eingabefeld und ein eigener Hintergrund für jeden Tarif.\r\n- Neue Grafikkarte: Bany erkennt sie und schlägt ein passendes Modell vor.\r\n\r\nMac, erstes Öffnen:\r\n1. Bany-AI-Mac-arm64.zip öffnen und „Bany AI“ in den Ordner „Programme“ ziehen.\r\n2. Bany AI doppelklicken. Der Mac meldet, dass er die App nicht prüfen kann. Klick auf „Fertig“.\r\n3. Systemeinstellungen öffnen, dann „Datenschutz & Sicherheit“, ganz unten bei Bany AI auf „Dennoch öffnen“.\r\n4. Fragt der Mac nach dem Schlüsselbund, klick auf „Immer erlauben“. Das kann nach einem Update noch einmal kommen.\r\n\r\nDie Stimme Jane stammt aus dem VCTK-Datensatz (CC BY 4.0), das Sprachmodell Pocket TTS von Kyutai (CC BY 4.0).",
-   "published_at": "2026-12-24T02:29:10Z",
-   "tag": "v7.1.0",
+   "changelog": "## Bany AI 7.1.1\n\nBany AI 7.1.1\r\n\r\n- Mit einer Grafikkarte rechnet Bany jetzt auch deren freien Speicher mit. Helfer arbeiten dadurch öfter gleichzeitig, und Bany merkt sich mehr vom Gespräch, auch wenn im normalen Arbeitsspeicher wenig frei ist.\r\n\r\nNeu in 7.1.0:\r\n- AETHER Code baut Apps jetzt Seite für Seite auf einem festen Grundgerüst. Es hakt deine Wünsche ab und probiert alles aus, bevor es fertig sagt: alle Seiten, alle Knöpfe, den Neustart und ob alles gut lesbar ist.\r\n- Mehrere Aufträge in einer Nachricht: Bany trennt sie und arbeitet sie der Reihe nach ab.\r\n- Helfer können jetzt gleichzeitig arbeiten, auf deinem Computer bis zu drei, wenn der Arbeitsspeicher reicht. Bei großen Apps schlägt Bany selbst vor, wie viele Helfer sinnvoll sind. Leichte Aufgaben wie Nachschlagen macht ein kleines Modell, und Helfer können im Internet suchen.\r\n- Eingebaute Anleitung zum Programmieren mit über 400 Abschnitten. Bany schlägt darin selbst nach, zu Design, Webseiten, Apps, Spielen, Discord-Bots und Fehlern.\r\n- Häng ein Bild an und schreib „So soll es aussehen“. Dafür braucht es ein Modell, das Bilder versteht.\r\n- Bis zu zehn ältere Versionen deiner App, neun neue Vorlagen und neun neue Skills fürs Programmieren.\r\n- Bany merkt sich, welche Fehler schon passiert sind, und erkennt erfundene Links.\r\n- Hinweis über dem Eingabefeld, wenn dein Wochenlimit bald aufgebraucht ist.\r\n- Modelle löschen geht wieder.\r\n\r\nNeu in 7.0.6:\r\n- Bany kann jetzt malen: Schreib im Chat zum Beispiel „Mal mir einen Fuchs im Schnee“. Danach kannst du sagen, was anders sein soll, etwa „mach ihn blau“. Das Bild entsteht auf deinem Computer, unter Windows und auf dem Mac. Bany lädt das kleine Bildmodell einmalig von selbst (2,2 GB), wenn genug Platz frei ist. Ohne Grafikkarte dauert ein Bild etwa eine bis zwei Minuten, auf schwachen Computern länger. Schrift in Bildern gelingt nicht zuverlässig.\r\n- Zweiter Weg für hängende Downloads: Kommt von Ollamas Server kaum etwas an, holt Bany das Coding-Modell Ornith direkt vom Hersteller. Andere Modelle verbinden sich neu und laden an derselben Stelle weiter. Bany sagt dabei, was gerade los ist.\r\n- AETHER Code nimmt bei Mittel, Hoch und Ultra Code jetzt ein echtes Coding-Modell, wenn dein Arbeitsspeicher reicht (ab etwa 16 GB). Fehlt es noch, fragt Bany vor dem Laden, wenn du die Stufe anklickst.\r\n\r\nNeu in 7.0.5:\r\n- Neues Coding-Modell: Bei „Ultra Code“ in AETHER Code nimmt Bany jetzt Ornith 9B, wenn dein Computer genug Arbeitsspeicher dafür hat (ab etwa 16 GB, zum Beispiel ein MacBook mit M1). Es ist extra fürs Programmieren trainiert. Klick dafür einmal auf „Ultra Code“, dann lädt Bany es nach deinem Ja (5,6 GB). Bilder versteht es nicht, dafür nimm „Hoch“.\r\n- Auf dem Mac jetzt auch: die Internetsuche im Hintergrund und die neue Animation beim Aktualisieren.\r\n\r\nNeu in 7.0.4:\r\n- Bany schaut jetzt von selbst im Internet nach, wenn es um Namen, Spiele, Fakten oder Aktuelles geht. Zum Beispiel bei „Baue mir eine Website für …“ oder „Was ist …?“. Das passiert im Hintergrund, im Chat und in AETHER Code. Unter der Antwort stehen die Quellen.\r\n- Der Browser geht nur noch auf, wenn du darum bittest („Zeig mir das im Browser“) oder Bany eine Seite bedienen soll.\r\n- Für die Suche gehen nur die Suchwörter raus. Abschalten kannst du das unter Einstellungen › Datenschutz.\r\n\r\nNeu in 7.0.3:\r\n- Updates direkt mit dem lila Knopf in Bany, auch wenn du es über den Aether Launcher installiert hast.\r\n- Neue Animation beim Aktualisieren.\r\n\r\nNeu in 7.0.2:\r\n- Nutzungslimits neu gestaltet: Ein Klick auf den Ring unten links zeigt dein Geschenk, den Knopf zum Zurücksetzen und bei größerem Limit ein „2×“. Die Balken zeigen jetzt, wie viel du schon verbraucht hast.\r\n- Weihnachtsgeschenk für Ultimate: der bewegte Hintergrund „Goldene Winternacht“, jetzt auch auf dem Mac.\r\n\r\nNeu in Version 7:\r\n- Weihnachtspost: Klick bis zum 2. Januar auf dein Pet über dem neuen Chat.\r\n- Videos verstehen: Häng ein Video an und frag, was darin passiert. Ein Klick auf eine Zeit in der Antwort zeigt dir die Stelle. Ohne Grafikkarte dauert das etwas, und kleine lokale Modelle irren sich manchmal.\r\n- KI-Cut: Schneide direkt im gesprochenen Text, finde Stellen im Video und lass dir Titel, Beschreibung und Kapitel für YouTube schreiben. Unter Windows auch Kurzvideos im Hochformat und Untertitel im Bild.\r\n- Helfer: Schreib zum Beispiel „Nutze 3 Helfer und …“. Du siehst, wer was macht, und ein Prüfer schaut am Ende drüber.\r\n- Datenschutz: Nur lokal arbeiten, Warnung vor typischen Passwörtern, Schlüsseln, IBAN und Kartennummern, bevor sie an die Cloud gehen, Chats löschen und alle Daten exportieren.\r\n- Live-Studio in AETHER Code: Die Webseite wächst neben dem Gespräch mit. Klick an, was anders werden soll.\r\n- Mehrere Sitzungen: Schreib in anderen Chats weiter, während Bany arbeitet.\r\n- Pets mit Lumo, Schnee auf dem Eingabefeld und ein eigener Hintergrund für jeden Tarif.\r\n- Neue Grafikkarte: Bany erkennt sie und schlägt ein passendes Modell vor.\r\n\r\nMac, erstes Öffnen:\r\n1. Bany-AI-Mac-arm64.zip öffnen und „Bany AI“ in den Ordner „Programme“ ziehen.\r\n2. Bany AI doppelklicken. Der Mac meldet, dass er die App nicht prüfen kann. Klick auf „Fertig“.\r\n3. Systemeinstellungen öffnen, dann „Datenschutz & Sicherheit“, ganz unten bei Bany AI auf „Dennoch öffnen“.\r\n4. Fragt der Mac nach dem Schlüsselbund, klick auf „Immer erlauben“. Das kann nach einem Update noch einmal kommen.\r\n\r\nDie Stimme Jane stammt aus dem VCTK-Datensatz (CC BY 4.0), das Sprachmodell Pocket TTS von Kyutai (CC BY 4.0).\r\n\n\nMac: Die Datei Bany-AI-Mac-arm64.zip ist weiter Version 7.1.0. Die Änderung in 7.1.1 betrifft nur Windows-PCs mit Grafikkarte.",
+   "published_at": "2026-12-25T01:36:39Z",
+   "tag": "v7.1.1",
    "repo": "aethersoftware-NEW/Bany-AI",
    "repo_url": "https://github.com/aethersoftware-NEW/Bany-AI",
-   "release_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v7.1.0",
+   "release_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/tag/v7.1.1",
    "homepage": "",
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 5,
+   "downloads": 2,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -2526,7 +2540,7 @@
     "size": 2635,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v11.0.0/latest.json",
     "digest": "sha256:205873409a2d44c98ced3ac5edd720c953f7c71276bec0eaf123f1871341829c",
-    "download_count": 35
+    "download_count": 37
    }
   ]
  }
