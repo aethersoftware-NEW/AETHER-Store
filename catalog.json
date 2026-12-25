@@ -43,7 +43,7 @@
    "body": "Unser erstes Spiel ist jetzt für alle da – kostenlos als Early Access, für Windows und Mac. Koop-Survival-Roadtrip in Pixel-Art: 15 Kapitel, Endlos-Modus, Sofa-Koop zu zweit und Online-Koop (Beta). Du findest es im Launcher unter Spiele."
   }
  ],
- "generated_at": "2026-12-25T02:49:37+00:00",
+ "generated_at": "2026-12-25T03:34:22+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -79,7 +79,7 @@
        "size": 82300230,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.1/Bany-AI.exe",
        "digest": "sha256:9a25974679736ef83d9db22fa2cbdb96e8d774353378c520be3d468f97fc26b6",
-       "download_count": 2
+       "download_count": 3
       },
       {
        "name": "bany-update-mac.json",
@@ -93,7 +93,7 @@
        "size": 6381,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.1/bany-update.json",
        "digest": "sha256:73c4176b92f8aabd93e65d85638e3ec7c26f89569f254b04737fa26781142465",
-       "download_count": 3
+       "download_count": 4
       }
      ]
     },
@@ -2111,7 +2111,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 2,
+   "downloads": 3,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -2540,7 +2540,7 @@
     "size": 2635,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v11.0.0/latest.json",
     "digest": "sha256:205873409a2d44c98ced3ac5edd720c953f7c71276bec0eaf123f1871341829c",
-    "download_count": 38
+    "download_count": 39
    }
   ]
  }
