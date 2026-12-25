@@ -43,7 +43,7 @@
    "body": "Unser erstes Spiel ist jetzt für alle da – kostenlos als Early Access, für Windows und Mac. Koop-Survival-Roadtrip in Pixel-Art: 15 Kapitel, Endlos-Modus, Sofa-Koop zu zweit und Online-Koop (Beta). Du findest es im Launcher unter Spiele."
   }
  ],
- "generated_at": "2026-12-25T00:08:54+00:00",
+ "generated_at": "2026-12-25T01:05:29+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -93,7 +93,7 @@
        "size": 6138,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.0/bany-update.json",
        "digest": "sha256:b1355412a4c506c10f6e28f4253ad3a41bffa12c93723c56ded2105d2ce71933",
-       "download_count": 10
+       "download_count": 11
       }
      ]
     },
@@ -742,7 +742,7 @@
        "size": 77077618,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Aether-Home/releases/download/v1.0.0-beta.1/Aether-Home-1.0.0-beta.1.apk",
        "digest": "sha256:0bf288ca18eb4455fb7679e7aa2ba6fd813c9c8eb1f8708b2a1c284833f52c1b",
-       "download_count": 1
+       "download_count": 2
       },
       {
        "name": "Aether-Studio-1.0.0-beta.1-Windows.zip",
@@ -2526,7 +2526,7 @@
     "size": 2635,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v11.0.0/latest.json",
     "digest": "sha256:205873409a2d44c98ced3ac5edd720c953f7c71276bec0eaf123f1871341829c",
-    "download_count": 33
+    "download_count": 35
    }
   ]
  }
