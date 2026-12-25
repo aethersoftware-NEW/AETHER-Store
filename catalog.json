@@ -43,7 +43,7 @@
    "body": "Unser erstes Spiel ist jetzt für alle da – kostenlos als Early Access, für Windows und Mac. Koop-Survival-Roadtrip in Pixel-Art: 15 Kapitel, Endlos-Modus, Sofa-Koop zu zweit und Online-Koop (Beta). Du findest es im Launcher unter Spiele."
   }
  ],
- "generated_at": "2026-12-25T09:12:46+00:00",
+ "generated_at": "2026-12-25T09:56:00+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -86,14 +86,14 @@
        "size": 6149,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.3.0/bany-update-mac.json",
        "digest": "sha256:93e43772761f2a420c75073f9f5c91c84f1833f072687b035aca3521383e4dc8",
-       "download_count": 1
+       "download_count": 2
       },
       {
        "name": "bany-update.json",
        "size": 9090,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.3.0/bany-update.json",
        "digest": "sha256:a00945e176c48821c19f72967b7b97afd47e28a61f85c27bac6db7845555ca09",
-       "download_count": 2
+       "download_count": 3
       }
      ]
     },
@@ -126,14 +126,14 @@
        "size": 6149,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.2.0/bany-update-mac.json",
        "digest": "sha256:93e43772761f2a420c75073f9f5c91c84f1833f072687b035aca3521383e4dc8",
-       "download_count": 1
+       "download_count": 4
       },
       {
        "name": "bany-update.json",
        "size": 7694,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.2.0/bany-update.json",
        "digest": "sha256:8f3d8bc7796513f81301c92507d539ccd92a6ca0855fd145fb4e95bf4adea5f9",
-       "download_count": 4
+       "download_count": 6
       }
      ]
     },
@@ -166,14 +166,14 @@
        "size": 6149,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.1/bany-update-mac.json",
        "digest": "sha256:93e43772761f2a420c75073f9f5c91c84f1833f072687b035aca3521383e4dc8",
-       "download_count": 2
+       "download_count": 3
       },
       {
        "name": "bany-update.json",
        "size": 6381,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.1/bany-update.json",
        "digest": "sha256:73c4176b92f8aabd93e65d85638e3ec7c26f89569f254b04737fa26781142465",
-       "download_count": 7
+       "download_count": 8
       }
      ]
     },
@@ -206,14 +206,14 @@
        "size": 6149,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.0/bany-update-mac.json",
        "digest": "sha256:93e43772761f2a420c75073f9f5c91c84f1833f072687b035aca3521383e4dc8",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "bany-update.json",
        "size": 6138,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.0/bany-update.json",
        "digest": "sha256:b1355412a4c506c10f6e28f4253ad3a41bffa12c93723c56ded2105d2ce71933",
-       "download_count": 12
+       "download_count": 13
       }
      ]
     },
@@ -246,14 +246,14 @@
        "size": 3897,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.5/bany-update-mac.json",
        "digest": "sha256:f027000f9d84fcd3220f3b1a4cf1ccb2453e471afcf90c126e08f1595089f259",
-       "download_count": 6
+       "download_count": 7
       },
       {
        "name": "bany-update.json",
        "size": 3886,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.5/bany-update.json",
        "digest": "sha256:4c2095701b755f46ef69e6b6680720ddf05a76745906cf47da2a16b506556420",
-       "download_count": 9
+       "download_count": 10
       }
      ]
     },
@@ -286,14 +286,14 @@
        "size": 2621,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.3/bany-update-mac.json",
        "digest": "sha256:70806bf716e4e1b4c84d4f4881314d1bcf1f894c9d8e631d8b7ec4f9c9769d57",
-       "download_count": 4
+       "download_count": 7
       },
       {
        "name": "bany-update.json",
        "size": 2906,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.3/bany-update.json",
        "digest": "sha256:dd8b0e9647e61149d67d37f058c50b8edd29cdb268eba4785e60f45f5b481a95",
-       "download_count": 4
+       "download_count": 5
       }
      ]
     },
@@ -326,14 +326,14 @@
        "size": 2621,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.2/bany-update-mac.json",
        "digest": "sha256:70806bf716e4e1b4c84d4f4881314d1bcf1f894c9d8e631d8b7ec4f9c9769d57",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "bany-update.json",
        "size": 2610,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.2/bany-update.json",
        "digest": "sha256:052a9517626d38a821c5c30165b3d9363c2d1ee60fb52b46dc4f69e66b4113f4",
-       "download_count": 3
+       "download_count": 4
       }
      ]
     },
@@ -366,14 +366,14 @@
        "size": 2242,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.1/bany-update-mac.json",
        "digest": "sha256:97da80171d8ab02aeaae686f1c76a35e87d75f862f6b8acfab4f93f6b5451cdd",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "bany-update.json",
        "size": 2613,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.1/bany-update.json",
        "digest": "sha256:2c123e7c4ff75de65db4031a14753182ae7f3e3ce49233cc92c5a8a302003709",
-       "download_count": 6
+       "download_count": 8
       }
      ]
     },
@@ -406,14 +406,14 @@
        "size": 2242,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.0/bany-update-mac.json",
        "digest": "sha256:97da80171d8ab02aeaae686f1c76a35e87d75f862f6b8acfab4f93f6b5451cdd",
-       "download_count": 2
+       "download_count": 4
       },
       {
        "name": "bany-update.json",
        "size": 2231,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.0.0/bany-update.json",
        "digest": "sha256:e6a87ce4ce7cb70b6a72c8d892a6e05e03ec38c603dc52fbfba948bd0789bd7a",
-       "download_count": 4
+       "download_count": 5
       }
      ]
     },
@@ -446,14 +446,14 @@
        "size": 1800,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v6.1.0/bany-update-mac.json",
        "digest": "sha256:8671ad1f44261ab748b77e0adff6d3edb22421d9d8322737c12b855e16be2eab",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "bany-update.json",
        "size": 1789,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v6.1.0/bany-update.json",
        "digest": "sha256:e9a1c8a4c10de1eb3ea61c5c9aa1530b1850ff84d718023911288d2a743659be",
-       "download_count": 6
+       "download_count": 7
       }
      ]
     }
@@ -2554,7 +2554,7 @@
     "size": 2635,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v11.0.0/latest.json",
     "digest": "sha256:205873409a2d44c98ced3ac5edd720c953f7c71276bec0eaf123f1871341829c",
-    "download_count": 45
+    "download_count": 46
    }
   ]
  }
