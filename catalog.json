@@ -43,7 +43,7 @@
    "body": "Unser erstes Spiel ist jetzt für alle da – kostenlos als Early Access, für Windows und Mac. Koop-Survival-Roadtrip in Pixel-Art: 15 Kapitel, Endlos-Modus, Sofa-Koop zu zweit und Online-Koop (Beta). Du findest es im Launcher unter Spiele."
   }
  ],
- "generated_at": "2026-12-24T23:34:50+00:00",
+ "generated_at": "2026-12-25T00:08:54+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -72,14 +72,14 @@
        "size": 237775950,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.0/Bany-AI-Mac-arm64.zip",
        "digest": "sha256:3a7cb28622f0679f3961431cf51270156dce532fc30c3b240e016ceab27c87c1",
-       "download_count": 2
+       "download_count": 3
       },
       {
        "name": "Bany-AI.exe",
        "size": 82298168,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.0/Bany-AI.exe",
        "digest": "sha256:8394efc708f9dbed8a8ddb65f7854d9e9430a8755c0aa42eaacccd926ace3231",
-       "download_count": 4
+       "download_count": 5
       },
       {
        "name": "bany-update-mac.json",
@@ -93,7 +93,7 @@
        "size": 6138,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v7.1.0/bany-update.json",
        "digest": "sha256:b1355412a4c506c10f6e28f4253ad3a41bffa12c93723c56ded2105d2ce71933",
-       "download_count": 9
+       "download_count": 10
       }
      ]
     },
@@ -461,7 +461,7 @@
        "size": 128448539,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Frostfleet-Royale/releases/download/v2.0.1/Frostfleet-Royale-macOS.zip",
        "digest": "sha256:b0c7cc765fb71cf94b4154a129783e12a647327996c92f8c2b79c07155082cec",
-       "download_count": 2
+       "download_count": 3
       },
       {
        "name": "Frostfleet-Royale-windows.zip",
@@ -2097,7 +2097,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 4,
+   "downloads": 5,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -2449,7 +2449,7 @@
     "size": 27781181,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v11.0.0/Aether-Launcher-mac-arm64.app.tar.gz",
     "digest": "sha256:5d3162e8693a0d2d5b874e89735f92275de54e59313747dc189344dd4ea5a27c",
-    "download_count": 1
+    "download_count": 2
    },
    {
     "name": "Aether-Launcher-mac-arm64.app.tar.gz.sig",
@@ -2526,7 +2526,7 @@
     "size": 2635,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v11.0.0/latest.json",
     "digest": "sha256:205873409a2d44c98ced3ac5edd720c953f7c71276bec0eaf123f1871341829c",
-    "download_count": 31
+    "download_count": 33
    }
   ]
  }
