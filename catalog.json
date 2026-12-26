@@ -43,7 +43,7 @@
    "body": "Unser erstes Spiel ist jetzt für alle da – kostenlos als Early Access, für Windows und Mac. Koop-Survival-Roadtrip in Pixel-Art: 15 Kapitel, Endlos-Modus, Sofa-Koop zu zweit und Online-Koop (Beta). Du findest es im Launcher unter Spiele."
   }
  ],
- "generated_at": "2026-12-26T00:22:07+00:00",
+ "generated_at": "2026-12-26T01:28:25+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -2554,7 +2554,7 @@
     "size": 2635,
     "browser_download_url": "https://github.com/aethersoftware-NEW/AETHER-Store/releases/download/v11.0.0/latest.json",
     "digest": "sha256:205873409a2d44c98ced3ac5edd720c953f7c71276bec0eaf123f1871341829c",
-    "download_count": 79
+    "download_count": 80
    }
   ]
  }
