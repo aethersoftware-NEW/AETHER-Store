@@ -43,7 +43,7 @@
    "body": "Unser erstes Spiel ist jetzt für alle da – kostenlos als Early Access, für Windows und Mac. Koop-Survival-Roadtrip in Pixel-Art: 15 Kapitel, Endlos-Modus, Sofa-Koop zu zweit und Online-Koop (Beta). Du findest es im Launcher unter Spiele."
   }
  ],
- "generated_at": "2026-12-26T20:44:44+00:00",
+ "generated_at": "2026-12-28T06:17:05+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
@@ -93,7 +93,7 @@
        "size": 1612,
        "browser_download_url": "https://github.com/aethersoftware-NEW/Bany-AI/releases/download/v8.0.0/bany-update.json",
        "digest": "sha256:476724697d0edfcb3d5e16d1c8f2c39deed4a0972810e82dc4612de6a7bb32ba",
-       "download_count": 5
+       "download_count": 7
       }
      ]
     },
