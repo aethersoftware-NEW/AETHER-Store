@@ -4,11 +4,11 @@
  "news": [
   {
    "kind": "event",
-   "emoji": "🎄",
+   "emoji": "🎆",
    "pinned": true,
-   "ts": 1798078925714,
-   "title": "Aether Launcher 11: das Weihnachtsupdate",
-   "body": "Neuer Aufbau, neue Farben und alle Aether-Apps auf einer Startseite. Dazu Weihnachtsmusik, Spotify direkt im Launcher und bis zum 26. Dezember ein Geschenk zum Auspacken."
+   "ts": 1798657915956,
+   "title": "Aether Launcher 11.1: die Silvesternacht",
+   "body": "Feuerwerk über der Stadt als bewegter Hintergrund, Raketen zum Selberzünden und der Countdown bis Mitternacht. Um 0 Uhr wartet ein Geschenk für alle auf der Startseite."
   },
   {
    "kind": "news",
@@ -43,7 +43,7 @@
    "body": "Unser erstes Spiel ist jetzt für alle da – kostenlos als Early Access, für Windows und Mac. Koop-Survival-Roadtrip in Pixel-Art: 15 Kapitel, Endlos-Modus, Sofa-Koop zu zweit und Online-Koop (Beta). Du findest es im Launcher unter Spiele."
   }
  ],
- "generated_at": "2026-12-30T19:11:49+00:00",
+ "generated_at": "2026-12-30T19:12:08+00:00",
  "user": "aethersoftware-NEW",
  "repos": [
   {
