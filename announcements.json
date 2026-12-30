@@ -4,11 +4,11 @@
   "news": [
     {
       "kind": "event",
-      "emoji": "🎄",
+      "emoji": "🎆",
       "pinned": true,
-      "ts": 1798078925714,
-      "title": "Aether Launcher 11: das Weihnachtsupdate",
-      "body": "Neuer Aufbau, neue Farben und alle Aether-Apps auf einer Startseite. Dazu Weihnachtsmusik, Spotify direkt im Launcher und bis zum 26. Dezember ein Geschenk zum Auspacken."
+      "ts": 1798657915956,
+      "title": "Aether Launcher 11.1: die Silvesternacht",
+      "body": "Feuerwerk über der Stadt als bewegter Hintergrund, Raketen zum Selberzünden und der Countdown bis Mitternacht. Um 0 Uhr wartet ein Geschenk für alle auf der Startseite."
     },
     {
       "kind": "news",
